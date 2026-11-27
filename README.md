@@ -1,4 +1,4 @@
-# Evaluating Memanto for Tool Using AI agents
+# Evaluating Memanto on DolphinBench for AI agents
 
 ### 1. Clone the Memanto benchmark repo
 
