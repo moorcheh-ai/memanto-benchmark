@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_03ed38f1ce6245dd937d5b64685e9c8d",
+      "title": "July 2023 lifecycle owner handoff",
+      "body": "# July 2023 lifecycle owner handoff\n\n**Handoff period:** July 2023. This was a working owner-lane assignment for July, not permanent organizational ownership or a formal company process.\n\n**Owner:** Ines held the lifecycle-fork risk-map and copy-boundary lane.\n\n**Basis:** The assignment was informed by two workstreams:\n- The guarded **Helio Start** plan.\n- The limited **expansion-nudge** read that became **Expansion Assist**.\n\n**Route future archive questions to Ines when they concern:**\n- Lifecycle-fork assumptions, risks, or routing boundaries.\n- Copy boundaries and reusable lifecycle learnings from Helio Start or Expansion Assist.\n- Whether a lifecycle branch, refusal path, or message should be adapted, held for an eligibility/support decision, or kept out of scope.\n\nThis note records the July 2023 handoff only; it does not establish enduring ownership.",
+      "folder": "Archive",
+      "created_at": "2026-11-26T01:21:57.016445Z",
+      "url": "https://docs.mock/doc_03ed38f1ce6245dd937d5b64685e9c8d"
+    }
+  ]
+}

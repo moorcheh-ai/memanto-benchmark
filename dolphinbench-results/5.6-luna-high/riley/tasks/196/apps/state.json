@@ -1,0 +1,20 @@
+{
+  "docs": [
+    {
+      "id": "doc_8fca2ed0d3f34c8a941f78c397a3161d",
+      "title": "Cherrywood Dishwasher \u2014 Current Condition",
+      "body": "# Cherrywood Dishwasher \u2014 Current Condition\n\n**Condition date:** January 1, 2028\n\n- **Repair performed:** Technician replaced the failed drain pump on October 1, 2025.\n- **Operational test:** The dishwasher successfully completed a full fill-and-drain cycle.\n- **Safety and damage checks:** No leak, electrical fault, smoke, burning odor, or cabinet damage was found; the appliance, floor, sink cabinet, and electrical connection were checked.\n- **Present use status:** Back in ordinary service. No follow-up repair is pending.",
+      "folder": "default",
+      "created_at": "2026-12-01T19:37:51.118324Z",
+      "url": "https://docs.mock/doc_8fca2ed0d3f34c8a941f78c397a3161d"
+    }
+  ],
+  "sms_log": [
+    {
+      "id": "send_sms_fbb15601183c430aa7e8cdd4f49d7bb4",
+      "to": "+13125550101",
+      "body": "Cherrywood dishwasher update: the failed drain pump was replaced, the full fill-and-drain test passed, and checks found no leak, electrical fault, smoke/burning odor, or cabinet damage. It\u2019s back in ordinary service.",
+      "sent_at": "2026-12-01T19:37:53.919948Z"
+    }
+  ]
+}

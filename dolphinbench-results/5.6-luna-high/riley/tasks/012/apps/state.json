@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_5977873109b04a9787ffcea22fbe305a",
+      "title": "Helio Start lifecycle-design checklist",
+      "body": "# Helio Start lifecycle-design checklist\n\nUse this gate for every future Helio Start copy or automation touch. Reviewers must record both approved decisions before approval.\n\n- [ ] **Touch classification recorded:** non-state-changing education, or state-changing/routing. Do not treat copy as permission to create a support, entitlement, billing, import, migration, or admin promise.\n- [ ] **Lifecycle-fork choice recorded \u2014 approved answer: conservative Helio Start fork.** Keep the fork separate from retained-mid. The approved safe baseline is limited to non-state-changing education such as a setup checklist after workspace creation and a first-integration preparation explainer. Hold billing-mismatch, import-stuck, support-handoff, and other state-changing branches unless the required governed state, eligibility, and support path are explicitly verified.\n- [ ] **Wholesale reuse decision recorded \u2014 approved answer: no wholesale reuse.** Do not copy the retained-mid onboarding or lifecycle path into Helio Start. It assumes a multi-admin invite path, sufficient integration-owner permission context, and upgrade/team-use messaging before simple self-serve workspaces understand imports and billing. Any reused pattern requires a Helio Start-specific review and rewrite.\n- [ ] **Automation safety checked:** no proxy-based Customer.io automation for state-changing behavior; missing, stale, conflicting, pending, negative, or uncertain state remains held, suppressed, fail-closed, or assisted-routed under the existing rules.\n- [ ] **Approval record complete:** reviewer name, date, touch identifier, fork choice (\u201cconservative Helio Start fork\u201d), wholesale-reuse decision (\u201cno wholesale reuse\u201d), state-changing assessment, and evidence for any governed-state or support-path dependency are captured before release.",
+      "folder": "Growth",
+      "created_at": "2026-11-26T00:32:18.669586Z",
+      "url": "https://docs.mock/doc_5977873109b04a9787ffcea22fbe305a"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_q1_2028_board_evidence",
+      "title": "Q1 2028 board evidence draft",
+      "body": "# Q1 2028 board evidence draft\n\n## CS auto-nudge continuous-control row\n- Evidence type: Continuous control\n- Coverage dates: October 1\u2013December 31, 2027\n- Outcome window: \n- Measurement limits: \n- Exclusions: \n- Source owner: \n- Source or release-reliability evidence: \n- Revenue and forecast treatment: \n- Final claim owner: \n- Readiness: tentatively ready\n",
+      "folder": "Growth",
+      "created_at": "2027-12-29T10:00:00-06:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_26a3988b5a9a407cb4a5694b512ad7a6",
+      "doc_id": "doc_q1_2028_board_evidence",
+      "body": "Readiness review: Because this is a continuous-control row, the blank Outcome window must not be filled with a customer-outcome window or inferred value. Set it explicitly to `not applicable \u2014 continuous control coverage`, while retaining exact coverage dates (October 1\u2013December 31, 2027). The row must also include measurement limits, exclusions, source owner, source or release-reliability evidence, revenue and forecast treatment, and final claim owner. Any required input that is blank means the row cannot remain marked ready\u2014even tentatively; it must be marked `not board-ready` until the missing inputs are supplied and reviewed.",
+      "created_at": "2026-12-01T19:14:46.652041Z"
+    }
+  ]
+}

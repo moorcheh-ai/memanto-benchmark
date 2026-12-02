@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_e927c666f0b44cb69f73293a44b8c747",
+      "title": "Q4 Pricing Path Clarity Test \u2014 completed metric scorecard",
+      "body": "# Q4 Pricing Path Clarity Test \u2014 completed metric scorecard\n\n**Status:** Completed and certified\n\n| Metric | Control | Treatment | Read |\n|---|---:|---:|---|\n| Organic pricing-page sessions | 1,639 | 1,647 | 3,286 total; 50/50 assignment |\n| Helio Start eligibility-flow starts later routed out for an existing unsupported condition | 38/344 (11.0%) | 25/352 (7.1%) | **35.7% relative reduction**; exceeds the predeclared \u226525% threshold |\n| Eligible-workspace admission completion | 43.8% | 44.1% | +0.3 percentage points; within the guardrail of no more than a 1.5-point decline |\n| Account-level support time, 90th percentile | 71 min | 74 min | +3 minutes; within the guardrail of no more than a 10-minute increase |\n\n**Cohort consistency:** The favorable direction on unsupported-condition route-outs and both guardrails held across all three complete weekly cohorts and the November 10\u201316 stabilization cohort.\n\n**Concurrent-change check:** No unrelated pricing-page layout or UI change occurred during the test, including the stabilization window; attribution was clean.\n\n**Conclusion:** The completed read supports the path-separated treatment for fewer unsupported self-serve starts while preserving admission completion and support-time guardrails.",
+      "folder": "default",
+      "created_at": "2026-11-26T00:53:54.965889Z",
+      "url": "https://docs.mock/doc_e927c666f0b44cb69f73293a44b8c747"
+    }
+  ]
+}

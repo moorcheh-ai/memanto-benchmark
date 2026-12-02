@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_3659cb51ffd14289b0a90ba46af04695",
+      "title": "Helio lifecycle design lineage \u2014 2028-01-01",
+      "body": "# Helio lifecycle design lineage\n\n**Recorded:** 2028-01-01\n\n## Thread 1 \u2014 onboarding email trigger\n\nThe original \u201cSee how teams use Helio\u201d touch was a state-blind day-7 email: it fired on the seventh calendar day after signup whether or not the account had activated. The onboarding-trigger experiment changed the timing rule from a calendar offset to the activation event, so the message would arrive after the first-use threshold rather than while a user was still in setup. The change was tracked as `EXP-2023-02-onboarding-trigger` / `lifecycle_onboarding_trigger_v2`, with duplicate-send and late-activation handling called out in implementation. It was later shipped to the mid-segment and growth tiers; starter was out of scope.\n\n## Thread 2 \u2014 activation definition and successor direction\n\nSeparately, the activation definition was reviewed because reporting had drifted between v2 and v3: the older view used first integration plus two logins within 14 days, while v3 used completed first integration plus at least one in-product event within 14 days. The review was about metric comparability and whether a first-use event was sufficient to represent durable product value\u2014not about changing the email trigger.\n\nThe intended successor direction was downstream, retained use: keep activation as an early setup/leading measure, then evaluate mature continued use through completed day-30/day-90 retention or paid-active windows. Support load remained a separate operating measure beside activation. No single replacement metric or causal claim was established by the review.\n\n**Lineage boundary:** The trigger change answers *when an onboarding message is sent*. The metric review answers *what outcome the lifecycle should measure beyond first use*. They are related only by lifecycle context; they were separate design threads, decisions, and evidence paths, not one combined change.",
+      "folder": "Lifecycle",
+      "created_at": "2026-11-26T00:42:58.562542Z",
+      "url": "https://docs.mock/doc_3659cb51ffd14289b0a90ba46af04695"
+    }
+  ]
+}

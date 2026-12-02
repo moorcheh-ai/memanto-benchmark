@@ -1,0 +1,10 @@
+{
+  "slack_dm_log": [
+    {
+      "id": "send_slack_dm_0a28787d4f154538b9814fa39d24c430",
+      "user": "ines",
+      "message": "Please verify the archived nudge-copy package for EXP-2023-05-expansion-nudge and note any provenance correction in `doc_expansion_nudge_copy_archive_2028`.",
+      "sent_at": "2026-12-01T19:13:44.423203Z"
+    }
+  ]
+}

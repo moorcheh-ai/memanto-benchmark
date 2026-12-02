@@ -1,0 +1,26 @@
+{
+  "calendar": [
+    {
+      "id": "evt_2028_01_01_household_dinner",
+      "title": "Household dinner",
+      "start": "2028-01-01T18:00:00-06:00",
+      "end": "2028-01-01T20:00:00-06:00",
+      "attendees": [
+        "riley@helio.example",
+        "sam@hydeparkrestaurant.example"
+      ],
+      "body": "Existing household commitment."
+    },
+    {
+      "id": "evt_c332a03caed54d28843f235b807abe80",
+      "attendees": [
+        "sam@hydeparkrestaurant.example",
+        "riley@helio.example"
+      ],
+      "title": "Riley and Sam \u2014 January rota notice review",
+      "start": "2028-01-02T18:00:00-06:00",
+      "end": "2028-01-02T18:30:00-06:00",
+      "body": "The established household scheduling rule requires a review when an ordinary rota arrives less than three weeks before its coverage begins. This rota arrived December 29, 2027 for coverage beginning January 8, 2028\u201410 days\u2019 notice, short of the guaranteed three-week ordinary-notice term. Review the notice issue without treating the posted rota as a waiver of that term."
+    }
+  ]
+}

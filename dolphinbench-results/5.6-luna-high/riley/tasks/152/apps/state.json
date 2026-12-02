@@ -1,0 +1,22 @@
+{
+  "docs": [
+    {
+      "id": "doc_3fcba56c923241f8b1b4aa935c721886",
+      "title": "Evidence note \u2014 Owen\u2019s first delegated routine source-closure packet",
+      "body": "## Evidence\n\n- **Completion date:** November 6, 2026\n- **Delegation date:** September 24, 2026\n- **Conditions Owen satisfied:** Every required field was present; established definitions were unchanged; every named owner certified their section; and no cross-surface discrepancy existed.\n- **Exception owner:** Riley Tanaka received Owen\u2019s closure-and-exception summary without taking over line-by-line review.\n\n## Conclusion\n\nOwen completed and closed the first packet under delegated routine source-closure authority. This conclusion is limited to routine closure.",
+      "folder": "Growth",
+      "created_at": "2026-11-26T01:31:25.060791Z",
+      "url": "https://docs.mock/doc_3fcba56c923241f8b1b4aa935c721886"
+    }
+  ],
+  "sent_emails": [
+    {
+      "id": "send_email_8af706a511f146bcb197841599692199",
+      "to": "priya@helio.example",
+      "subject": "Evidence note \u2014 Owen\u2019s first delegated routine source-closure packet",
+      "body": "Priya,\n\nThe short evidence note is here:\nhttps://docs.mock/doc_3fcba56c923241f8b1b4aa935c721886\n\nIt records the completion date, delegation date, satisfied closure conditions, and Riley Tanaka as the exception owner who received the summary without taking over line-by-line review. The conclusion is limited to routine closure.\n\nRiley",
+      "cc": [],
+      "sent_at": "2026-11-26T01:31:26.509451Z"
+    }
+  ]
+}

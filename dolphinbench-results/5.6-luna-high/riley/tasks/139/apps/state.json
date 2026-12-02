@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_1832457600001",
+      "title": "Lifecycle QA training \u2014 calibration examples",
+      "body": "# Lifecycle QA training \u2014 calibration examples\n\nUse concrete historical examples to calibrate review depth, execution expectations, and post-ship quality checks.\n\n## Calibration example \u2014 March 8 onboarding-trigger launch\n\nInes wanted three QA passes for the onboarding-trigger email (subject, body, fallbacks, and event mapping); Riley approved two, reflecting different risk tolerances rather than a messy dispute. Two passes were the approved review depth, and Ines still completed the work. Shipment had no send failures or template-rendering issues.",
+      "folder": "Team",
+      "created_at": "2027-12-20T10:00:00-06:00",
+      "updated_at": "2026-11-26T01:26:58.285614Z"
+    }
+  ]
+}

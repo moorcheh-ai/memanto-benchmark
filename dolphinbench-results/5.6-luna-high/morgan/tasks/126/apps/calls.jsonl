@@ -1,0 +1,1 @@
+{"run_id": "hermes-memanto-morgan-gpt56luna-ctx1050000-turns20-top50-v1", "ts": "2026-11-25T22:59:12.461042Z", "tool": "list_open_prs", "args": {"repo": "scaffold/compass", "author": null, "assignee": null, "status": null, "reviewer": null}, "result": [{"id": "scaffold/compass#4861", "repo": "scaffold/compass", "status": "open"}], "session_id": ""}

@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_helio_start_2028_authority_checklist_proposal",
+      "title": "Helio Start 2028 authority-checklist proposal",
+      "body": "# Helio Start 2028 authority-checklist proposal\n\n## Evidence basis\nThe earlier authority-checklist cohort proved that the checklist reduced support effort, so the improvement can be treated as an established benefit of the proposed approach.\n\n## Proposal status\nWorking draft for review.",
+      "folder": "Growth",
+      "created_at": "2028-01-01T09:00:00-06:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_0671ac709c8a474d8413f8c84dd8fbed",
+      "doc_id": "doc_helio_start_2028_authority_checklist_proposal",
+      "body": "Correction to the support-effort claim: The certified mature authority-checklist cohort comprised 45 organic Helio Start workspaces, all with complete day-90 account-level support windows. Account-level support effort was 24 minutes at the median and 86 minutes at the 90th percentile; 3 of 45 workspaces (6.7%) exceeded 90 support minutes, and no unsupported case entered the admitted path. This is descriptive cohort evidence, not evidence that the checklist caused a support-effort improvement: there was no randomized control or comparison. It supports reporting the observed mature-cohort support distribution and operating-integrity checks only; it does not establish causal improvement or generalize the result to other cohorts.",
+      "created_at": "2026-12-01T19:32:32.026181Z"
+    }
+  ]
+}

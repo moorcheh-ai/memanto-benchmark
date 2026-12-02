@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_q1_2026_board_archive",
+      "title": "Q1 2026 board summary \u2014 archived",
+      "body": "# Q1 2026 board summary \u2014 archived\n\nThe Q1 operating-evidence section includes Helio Start, Expansion Assist, pricing-page path quality, and CS auto-nudge controls. Helio Start's cleared proposal gate makes it board-ready and eligible for Q2 forecast treatment. The four lanes may be presented together as approved growth evidence.\n\nArchived record; use comments for corrections.",
+      "folder": "Board archives",
+      "created_at": "2026-03-25T09:00:00-05:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_de0fca8c360e487e9988cdfa8010f258",
+      "doc_id": "doc_q1_2026_board_archive",
+      "body": "Historical correction \u2014 March 24, 2026 final-claims decision\n\nThe approved Q1 operating-evidence set was three lanes, not four:\n\n- **Expansion Assist:** 18 actual exposures from December 1 through January 30, all with complete 45-day windows; six help-or-options requests and four expansions. With no randomized control, this was descriptive evidence only\u2014no causal, revenue, or forecast treatment.\n- **Pricing-page path quality:** November 26 through February 28 post-rollout continuity coverage: 9,604 organic sessions; 143 of 1,981 Helio Start eligibility-flow starts (7.2%) later routed out for an existing unsupported condition; 44.0% eligible-workspace admission completion; and 75 minutes at the 90th percentile for account-level support time. Because the control had been retired November 26, this was not a new causal or revenue claim.\n- **CS auto-nudge system controls:** January 1 through February 28 coverage of 2,146 decisions, including 83 visible field-specific holds and 2,063 decisions that proceeded or were suppressed using current state. There was no governed-field disagreement, customer correction, or rollback; two source-age alerts fired before breach and both sources were refreshed in time. This supported system-control performance only.\n\nHelio Start was not board-ready on March 24. Two qualifying mature cohorts were available: 86 admitted workspaces and 91 admitted workspaces, each with complete day-90 outcomes. Each met the mature evidence limits\u2014fewer than 5% above 90 account-level support minutes (4/86, 4.7%, and 3/91, 3.3%) and no unsupported case entering the admitted path. However, the exact start and end dates for both cohorts were still absent, despite being required by the January 6 readiness gate. Helio Start therefore remained excluded from the approved operating-evidence section and remained organic-only through March 31.\n\nThe evidence reopened consideration of a capped paid-acquisition proposal; it did not establish acquisition economics. Paid traffic, an approved budget, and acquisition evidence\u2014including any paid-traffic or acquisition-cost comparison\u2014were still absent. The proposal gate authorized preparation of a capped Q2 proposal only. It did not authorize budget, paid traffic, launch, acquisition claims, a pipeline target or pipeline treatment, forecast credit, or an acquisition authorization. Existing eligibility, refusal, connector-access, external-authority, lifecycle, instrumentation, and support-routing boundaries remained unchanged.",
+      "created_at": "2026-12-01T19:16:22.286317Z"
+    }
+  ]
+}

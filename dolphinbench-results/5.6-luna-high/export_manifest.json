@@ -1,0 +1,31 @@
+{
+  "alex": {
+    "source_run": "tmp/hermes-memanto-alex-gpt56luna-high-turns20-top50-v1",
+    "selected_tasks": 200,
+    "saved_executions": 200,
+    "saved_grades": 200,
+    "tasks_with_raw_model_events": 200,
+    "missing_executions": [],
+    "missing_grades": []
+  },
+  "morgan": {
+    "source_run": "tmp/hermes-memanto-morgan-gpt56luna-ctx1050000-turns20-top50-v1",
+    "selected_tasks": 200,
+    "saved_executions": 200,
+    "saved_grades": 200,
+    "tasks_with_raw_model_events": 200,
+    "missing_executions": [],
+    "missing_grades": []
+  },
+  "riley": {
+    "source_run": "tmp/hermes-memanto-riley-gpt56luna-high-ctx1050000-turns20-top50-v1",
+    "selected_tasks": 200,
+    "saved_executions": 200,
+    "saved_grades": 199,
+    "tasks_with_raw_model_events": 200,
+    "missing_executions": [],
+    "missing_grades": [
+      "179"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "calendar": [
+    {
+      "id": "evt_d760d58324584ee5982fac97ee7039aa",
+      "attendees": [],
+      "title": "Annual condition inspection \u2014 Before the House Wakes",
+      "start": "2028-01-04T18:00:00-06:00",
+      "end": "2028-01-04T18:15:00-06:00",
+      "body": "Routine annual inspection. Use the condition-check sheet: inspect the full 9 \u00d7 12 in sheet, 11 \u00d7 14 in archival mat, 6.75 \u00d7 8.75 in window, all conservation-grade corner mounts (especially the replaced lower-right mount), and the frame/glazing. Check for shifting, moisture, tear, abrasion, adhesive contact, staining, distortion, or contact with the painted surface. Stop handling and seek a professional if any stop condition appears."
+    }
+  ],
+  "docs": [
+    {
+      "id": "doc_750ab9c18a364e2d9a58558a47172a42",
+      "title": "Before the House Wakes \u2014 condition-check sheet",
+      "body": "# Before the House Wakes\n\n**Baseline:** Last verified after the lower-right mount replacement (January 4, 2026).\n\n## Full mounting setup\n- **Artwork:** 7 \u00d7 9 in image on a 9 \u00d7 12 in full sheet of 140-pound cold-press watercolor paper.\n- **Mat:** 11 \u00d7 14 in archival mat; 6.75 \u00d7 8.75 in window. Mat material is archival; specific fiber composition is not recorded.\n- **Mounting:** Conservation-grade corner mounts at the sheet corners, with no pressure-sensitive adhesive contacting the paper. The lower-right corner mount was replaced and the assembly reassembled.\n- **Frame/glazing/display:** The work is in its archival frame in the Cherrywood painting corner. Frame and glazing/window materials are not specified in the verified baseline; do not infer them from other works.\n\n## Routine check\n- Sheet remains flat and undamaged: no moisture, tear, abrasion, or adhesive contact.\n- Confirm all corners remain seated, especially the lower-right replacement; the sheet is not shifting or pressed against the glazing.\n- Check mat and window for movement, staining, distortion, or contact with the painted surface.\n- Stop handling and seek a professional framer or conservator for buckling, moisture, sticking, abrasion, loose glazing, or a shifted mount that cannot be corrected without touching the sheet.\n\n**Status:** Secure in Cherrywood; no further conservation repair or professional intervention was pending at the last verification.",
+      "folder": "watercolor inventory",
+      "created_at": "2026-11-26T01:23:44.558664Z",
+      "url": "https://docs.mock/doc_750ab9c18a364e2d9a58558a47172a42"
+    }
+  ]
+}

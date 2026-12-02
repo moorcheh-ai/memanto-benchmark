@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_cce7fed17b5d4e1297ce2745e93794e2",
+      "title": "EXP-2023-02-pricing-page \u2014 Original Design Hypothesis Card",
+      "body": "## Historical design hypothesis \u2014 not an observed result\n\n**Experiment:** EXP-2023-02-pricing-page\n\n**Treatment concept:** Test a simplified pricing-page layout with explicit value-per-seat framing.\n\n**Target customer tiers:** Starter and Growth.\n\n**Intended conversion outcome:** Increase signup-to-paid conversion.\n\n**Minimum lift:** At least +1.5 percentage points versus control.\n\nThis card records what the original treatment was intended to prove at design time. It does not report, reinterpret, or imply the later observed experiment result.",
+      "folder": "pricing-page experiment archive",
+      "created_at": "2026-11-26T00:38:34.175423Z",
+      "url": "https://docs.mock/doc_cce7fed17b5d4e1297ce2745e93794e2"
+    }
+  ]
+}

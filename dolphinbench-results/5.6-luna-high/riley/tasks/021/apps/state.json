@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_8a713ce96cdb40bdba589a2ec8c9e092",
+      "title": "Pricing-test change-control checklist",
+      "body": "# Pricing-test change-control checklist\n\n**Scope:** Apply this checklist only to the pricing page being tested. Do not extend it to other pages, campaigns, or surfaces.\n\n## Blocked on the tested pricing page\n\n- [ ] No unrelated layout or UI changes during the test.\n- [ ] Do not move, reorder, resize, or restyle boxes, cards, forms, or major page sections.\n- [ ] Do not add unrelated interactions or responsive-structure changes.\n- [ ] Defer cleanup that could change the tested page\u2019s visual hierarchy or user flow until the test ends.\n\n## Allowed on the tested pricing page\n\n- [ ] Changes explicitly defined in the approved experiment treatment.\n- [ ] Content or copy edits that do not change the page layout or UI behavior.\n- [ ] Measurement or instrumentation fixes that preserve the tested experience and are documented before release.\n- [ ] Critical defect, accessibility, or compliance fixes, with the change recorded as a possible attribution concern.\n\nIf a proposed change does not clearly fit an allowed category, hold it until the pricing test is complete.",
+      "folder": "default",
+      "created_at": "2026-11-26T00:36:08.573745Z",
+      "url": "https://docs.mock/doc_8a713ce96cdb40bdba589a2ec8c9e092"
+    }
+  ]
+}

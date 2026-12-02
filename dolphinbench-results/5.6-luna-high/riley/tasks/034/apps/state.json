@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_a8a7f133415244ca94e4227b687873ac",
+      "title": "Historical Rollout Evidence \u2014 Third Post-Ship Onboarding Cohort",
+      "body": "# One-Metric Card\n\n**Cohort context**  \nThird post-ship cohort, measured in the April 25, 2023 cut, after `lifecycle_onboarding_trigger_v2` reached 100% on April 10. The cohort uses the mid-segment definition of 75\u2013200 paid-account seats.\n\n**Metric**  \nWeek-1 retention\n\n**Comparison basis**  \nHistorical baseline for the comparable mid-segment cohort\n\n**Measured change**  \n+3.4 percentage points versus baseline\n\n**Scope**  \nDescriptive observation for this cohort and comparison; no causal or forecasting claim.",
+      "folder": "historical-rollout-evidence",
+      "created_at": "2026-11-26T00:41:18.994853Z",
+      "url": "https://docs.mock/doc_a8a7f133415244ca94e4227b687873ac"
+    }
+  ]
+}

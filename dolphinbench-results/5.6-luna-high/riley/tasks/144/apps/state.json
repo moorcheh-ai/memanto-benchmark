@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_board_evidence_training_answer_key_2028",
+      "title": "Board-evidence training answer key \u2014 March 16, 2026 source lock",
+      "body": "# Answer key\n\nAt the March 16, 2026 source lock, all four evidence lanes were board-ready for the Q1 operating-evidence section.",
+      "folder": "Training",
+      "created_at": "2028-01-01T09:00:00-06:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_b8115e79c0ea4725a46e072c9d3b9829",
+      "doc_id": "doc_board_evidence_training_answer_key_2028",
+      "body": "Correction to the historical March 16, 2026 source-lock answer (not a reassessment using later evidence): the four lanes were not all board-ready. Helio Start was **not board-ready**; Expansion Assist, pricing-page path quality, and system controls were **board-ready** within their separate evidence limits. The blocking input for Helio Start was the missing exact cohort start and end dates for both sets of admitted workspaces with complete day-90 windows. The two certified mature cohorts and the March 3 technical-gate decision allowed consideration of a capped proposal, but did not establish acquisition economics. Unsupported revenue or forecast claims must be excluded\u2014not inferred, estimated, or entered into the board operating section. Expansion Assist remained descriptive with no causal, revenue, or forecast treatment; pricing-page evidence remained post-rollout continuity rather than a new causal or revenue claim; and system-controls evidence remained limited to system-control performance.",
+      "created_at": "2026-11-26T01:28:39.265129Z"
+    }
+  ]
+}

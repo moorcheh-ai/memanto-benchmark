@@ -1,0 +1,16 @@
+{
+  "slack_dm_log": [
+    {
+      "id": "send_slack_dm_a8845b87e5584a77a20713c458387577",
+      "user": "owen",
+      "message": "Owen \u2014 thank you for pulling the powered cut and making the rollback call clear when the pricing-page test needed to come off.",
+      "sent_at": "2026-11-26T01:33:12.958401Z"
+    },
+    {
+      "id": "send_slack_dm_6384eebc0c674277a2db61107873aff8",
+      "user": "ines",
+      "message": "Ines \u2014 thank you for catching the email QA issues before they turned into a larger mess.",
+      "sent_at": "2026-11-26T01:33:12.966883Z"
+    }
+  ]
+}

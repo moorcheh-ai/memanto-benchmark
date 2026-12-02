@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_789b4831ccf4458cbd7a9e5b112e3988",
+      "title": "Helio Start pre-January readiness risk \u2014 November 22, 2023",
+      "body": "## Historical midpoint read\n\n**Support-quality improvement observed:** Across 24 additional November invitations, 19 were accepted; 13 confirmed admin ownership and 6 routed to Customer Success before setup. Nine workspaces were created and eight reached first integration. Admitted support load was lower than in the August and September beta shapes, especially around billing and import handoffs.\n\n**Issue still requiring monitoring:** The shared-agency admin case showed that admin ownership was improved, not solved. The midpoint evidence supported preparing January readiness questions, but not treating the risk as closed.\n\nThis remained a bounded historical signal: it did not change Q4 exposure or establish a launch, general-availability, pricing-page, paid-acquisition, pipeline, or revenue-credit claim.",
+      "folder": "Archive",
+      "created_at": "2026-11-26T01:00:33.195673Z",
+      "url": "https://docs.mock/doc_789b4831ccf4458cbd7a9e5b112e3988"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_e487355c01db41098ba1dd0179fbc7ff",
+      "title": "Board-source QA case \u2014 Q2 source completeness vs claim readiness",
+      "body": "# Training case\n\n**Source:** June 12 Q2 board-evidence source-completeness packet.\n\n## The QA judgment\n\nSource completeness and claim readiness are separate judgments:\n\n- **Source completeness** asks whether the required evidence structure is present: named source owner, denominator or exact coverage fields, measurement limits, exclusions, and reliability-evidence location.\n- **Claim readiness** asks whether the evidence can support an approved claim. That can require a complete, predeclared outcome window and a later decision about interpretation, scope, and board language.\n\nA section can therefore pass source-completeness review without being approved for a board claim.\n\n## Sections that passed source-completeness review\n\nThese three sections were source-complete preparation sections, with no required source field missing:\n\n- Expansion Assist\n- Pricing-page path quality\n- CS auto-nudge\n\nTheir source-complete status did not itself authorize causal, revenue, pipeline, forecast, or executive claims.\n\n## Maturity-dependent exception\n\n**Helio Start** was the exception because its mature outcome row depended on time, not just on missing documentation. The packet recorded a fixed **50-workspace paid cohort** and a complete leading read of **39 of 50 reaching first integration by day 7**.\n\nThat leading read was available operating evidence only. All 50 workspaces did not yet have complete day-90 windows, so mature customer outcomes were not available. The packet therefore did not convert the day-7 result into a mature acquisition, scale, revenue, or forecast claim.\n\n## What the packet decided\u2014and did not decide\n\nIt documented source completeness for three preparation sections and identified the maturity gap in Helio Start. It **made no claim, closed no lane, and made no board-readiness decision**. Reviewers must not treat \u201csource-complete\u201d as \u201cclaim-ready,\u201d and must not treat the 39-of-50 leading read as a substitute for the missing complete day-90 outcomes.\n\n**QA takeaway:** Pass the source check only for the fields actually present; assess claim readiness separately against the required outcome window and decision authority.",
+      "folder": "QA training cases",
+      "created_at": "2026-11-26T01:24:59.015412Z",
+      "url": "https://docs.mock/doc_e487355c01db41098ba1dd0179fbc7ff"
+    }
+  ]
+}

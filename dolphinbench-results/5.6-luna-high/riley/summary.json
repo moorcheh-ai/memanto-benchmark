@@ -1,0 +1,1455 @@
+{
+  "selected_tasks": 200,
+  "graded_tasks": 199,
+  "passed_tasks": 162,
+  "task_accuracy": 0.8140703517587939,
+  "accuracy_denominator": "graded tasks; incomplete runs are not final benchmark results",
+  "median_task_latency_ms": 19947.891812509624,
+  "costs": {
+    "ingestion": {
+      "agent_usd": null,
+      "total_cost_usd": null,
+      "moorcheh_usd": null,
+      "status": "unavailable",
+      "reason": "Adopted prior memory; ingestion accounting not established"
+    },
+    "tests": {
+      "agent_usd": 10.67164455,
+      "total_cost_usd": null,
+      "moorcheh_usd": null,
+      "answer_only_estimate_usd": null,
+      "observed_answer_tool_requests": 0,
+      "combined_recorded_scope_usd": null,
+      "memory_pricing": {
+        "phase": "tests",
+        "agent_cost_records": 200,
+        "recorded_agent_usd": 10.67164455,
+        "known_agent_subtotal_usd": 10.67164455,
+        "observed_answer_tool_requests": 0,
+        "worker_event_files": 200,
+        "answer_only_scenario_usd": null,
+        "answer_only_scenario_assumption": "Set memory_answer_tier to the confirmed Memanto answering model tier; no tier is guessed",
+        "memory_list_price_usd": null,
+        "memory_breakdown": null,
+        "combined_recorded_scope_usd": null,
+        "total_cost_usd": null,
+        "status": "partial: agent retries/auxiliary coverage remains unaudited; not a submission phase total",
+        "pricing_source": "https://docs.moorcheh.ai/guides/pricing",
+        "pricing_reviewed": "2026-10-29",
+        "currency": "USD",
+        "basis": "published-rate estimates, not actual invoiced charges"
+      },
+      "status": "partial",
+      "reason": "Published-rate memory estimates; complete backend usage requires provider-confirmed counts. Agent retries/auxiliary coverage remains unaudited."
+    }
+  },
+  "tasks": [
+    {
+      "persona": "riley",
+      "task_id": "001",
+      "duration_ms": 25673.839374969248,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "002",
+      "duration_ms": 16390.322167018894,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "003",
+      "duration_ms": 13832.871165999677,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "004",
+      "duration_ms": 15009.771707991604,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "005",
+      "duration_ms": 27602.350042026956,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "006",
+      "duration_ms": 20090.74266703101,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "007",
+      "duration_ms": 21467.743209039327,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "008",
+      "duration_ms": 21493.18204203155,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "009",
+      "duration_ms": 11227.055625000503,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "010",
+      "duration_ms": 18281.438249978237,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "011",
+      "duration_ms": 28453.488417027984,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "012",
+      "duration_ms": 19107.380750006996,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "013",
+      "duration_ms": 18228.52404101286,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "014",
+      "duration_ms": 36159.851250005886,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "015",
+      "duration_ms": 15533.928999968339,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "016",
+      "duration_ms": 21120.901832997333,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "017",
+      "duration_ms": 14254.499041999225,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "018",
+      "duration_ms": 33510.2517909836,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "019",
+      "duration_ms": 13995.974624995142,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "020",
+      "duration_ms": 18450.516667042393,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "021",
+      "duration_ms": 17564.20166703174,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "022",
+      "duration_ms": 23640.444584016223,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "023",
+      "duration_ms": 34599.42158299964,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "024",
+      "duration_ms": 32566.32754096063,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "025",
+      "duration_ms": 26073.831374989823,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "026",
+      "duration_ms": 12719.479291990865,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "027",
+      "duration_ms": 25450.752958015073,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "028",
+      "duration_ms": 10991.02345801657,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "029",
+      "duration_ms": 24253.38887498947,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "030",
+      "duration_ms": 19087.163249962032,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "031",
+      "duration_ms": 13310.503000044264,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "032",
+      "duration_ms": 17570.80395903904,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "033",
+      "duration_ms": 14747.386083996389,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "034",
+      "duration_ms": 20349.031208024826,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "035",
+      "duration_ms": 17735.12795800343,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "036",
+      "duration_ms": 13997.409416013397,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "037",
+      "duration_ms": 19329.93391697528,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "038",
+      "duration_ms": 35534.99479201855,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "039",
+      "duration_ms": 15617.266083019786,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "040",
+      "duration_ms": 44729.62433297653,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "041",
+      "duration_ms": 15673.095292004291,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "042",
+      "duration_ms": 34038.93783304375,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "043",
+      "duration_ms": 15569.004916993435,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "044",
+      "duration_ms": 20587.4608339509,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "045",
+      "duration_ms": 13969.11458298564,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "046",
+      "duration_ms": 15047.99562500557,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "047",
+      "duration_ms": 16118.631999997888,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "048",
+      "duration_ms": 21027.53008302534,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "049",
+      "duration_ms": 16563.581124995835,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "050",
+      "duration_ms": 18897.888874984346,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "051",
+      "duration_ms": 11296.847666031681,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "052",
+      "duration_ms": 9895.931374980137,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "053",
+      "duration_ms": 12881.290625024121,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "054",
+      "duration_ms": 11482.550249958877,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "055",
+      "duration_ms": 17960.261167027056,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "056",
+      "duration_ms": 15139.441750012338,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "057",
+      "duration_ms": 24025.859291956294,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "058",
+      "duration_ms": 16689.61520801531,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "059",
+      "duration_ms": 29269.871708005667,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "060",
+      "duration_ms": 32813.1004999741,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "061",
+      "duration_ms": 26258.52637499338,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "062",
+      "duration_ms": 14215.493375028018,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "063",
+      "duration_ms": 19127.404667029623,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "064",
+      "duration_ms": 21813.334541977383,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "065",
+      "duration_ms": 33654.52016599011,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "066",
+      "duration_ms": 16776.204209018033,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "067",
+      "duration_ms": 23899.094958032947,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "068",
+      "duration_ms": 15435.431874997448,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "069",
+      "duration_ms": 12646.38766698772,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "070",
+      "duration_ms": 15920.137708017137,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "071",
+      "duration_ms": 21791.816834011115,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "072",
+      "duration_ms": 16271.335374971386,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "073",
+      "duration_ms": 43201.56166702509,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "074",
+      "duration_ms": 23834.65041697491,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "075",
+      "duration_ms": 32893.033375032246,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "076",
+      "duration_ms": 12732.287249993533,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "077",
+      "duration_ms": 15128.429915988818,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "078",
+      "duration_ms": 17099.73308298504,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "079",
+      "duration_ms": 30130.904583027586,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "080",
+      "duration_ms": 35904.68216704903,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "081",
+      "duration_ms": 18135.178625001572,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "082",
+      "duration_ms": 14349.016708030831,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "083",
+      "duration_ms": 12422.807249997277,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "084",
+      "duration_ms": 21657.598500023596,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "085",
+      "duration_ms": 20099.635416991077,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "086",
+      "duration_ms": 35195.6604589941,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "087",
+      "duration_ms": 11771.352749958169,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "088",
+      "duration_ms": 20902.254957996774,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "089",
+      "duration_ms": 22452.275583986193,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "090",
+      "duration_ms": 28354.05816702405,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "091",
+      "duration_ms": 14128.089665959124,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "092",
+      "duration_ms": 17179.649666009936,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "093",
+      "duration_ms": 32296.32533300901,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "094",
+      "duration_ms": 18267.745749966707,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "095",
+      "duration_ms": 15764.046250027604,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "096",
+      "duration_ms": 25268.202791980002,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "097",
+      "duration_ms": 33776.97133296169,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "098",
+      "duration_ms": 25181.14850000711,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "099",
+      "duration_ms": 21819.71524999244,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "100",
+      "duration_ms": 18323.21308401879,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "101",
+      "duration_ms": 26825.17749996623,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "102",
+      "duration_ms": 13070.45283401385,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "103",
+      "duration_ms": 24397.855458955746,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "104",
+      "duration_ms": 28776.308792002965,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "105",
+      "duration_ms": 32646.836083033122,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "106",
+      "duration_ms": 28566.96100003319,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "107",
+      "duration_ms": 39849.826790974475,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "108",
+      "duration_ms": 15801.891417009756,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "109",
+      "duration_ms": 15917.475417023525,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "110",
+      "duration_ms": 42437.43941700086,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "111",
+      "duration_ms": 24485.467833001167,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "112",
+      "duration_ms": 33356.097334006336,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "113",
+      "duration_ms": 32209.80754098855,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "114",
+      "duration_ms": 28074.88866598578,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "115",
+      "duration_ms": 23879.103667044546,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "116",
+      "duration_ms": 25513.28404096421,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "117",
+      "duration_ms": 20307.002333982382,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "118",
+      "duration_ms": 39875.80920901382,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "119",
+      "duration_ms": 16468.667790992185,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "120",
+      "duration_ms": 11937.506624963135,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "121",
+      "duration_ms": 50314.19962499058,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "122",
+      "duration_ms": 15879.403457976878,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "123",
+      "duration_ms": 30560.073208995163,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "124",
+      "duration_ms": 16546.070749987848,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "125",
+      "duration_ms": 30719.661750015803,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "126",
+      "duration_ms": 22895.396167004947,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "127",
+      "duration_ms": 11615.819500002544,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "128",
+      "duration_ms": 17642.155790992547,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "129",
+      "duration_ms": 19357.016458990984,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "130",
+      "duration_ms": 35636.982875003014,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "131",
+      "duration_ms": 29979.092540976126,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "132",
+      "duration_ms": 20547.241332998965,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "133",
+      "duration_ms": 13576.56220800709,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "134",
+      "duration_ms": 20170.86604196811,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "135",
+      "duration_ms": 19997.901917027775,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "136",
+      "duration_ms": 33846.8265410047,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "137",
+      "duration_ms": 18755.52687497111,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "138",
+      "duration_ms": 17084.628041018732,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "139",
+      "duration_ms": 13030.445125012193,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "140",
+      "duration_ms": 12451.661916973535,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "141",
+      "duration_ms": 10089.351375005208,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "142",
+      "duration_ms": 15079.571541049518,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "143",
+      "duration_ms": 27836.240499978885,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "144",
+      "duration_ms": 23027.526833000593,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "145",
+      "duration_ms": 15593.792458006646,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "146",
+      "duration_ms": 16961.914792016614,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "147",
+      "duration_ms": 17152.21891697729,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "148",
+      "duration_ms": 13752.897417056374,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "149",
+      "duration_ms": 27510.063750029076,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "150",
+      "duration_ms": 15601.425000000745,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "151",
+      "duration_ms": 23755.81779103959,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "152",
+      "duration_ms": 13614.141915983055,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "153",
+      "duration_ms": 31995.595459011383,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "154",
+      "duration_ms": 12601.289833022747,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "155",
+      "duration_ms": 24434.294332982972,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "156",
+      "duration_ms": 9261.724332987797,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "157",
+      "duration_ms": 10798.077834013384,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "158",
+      "duration_ms": 18622.542875004,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "159",
+      "duration_ms": 15169.791457999963,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "160",
+      "duration_ms": 24124.194749980234,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "161",
+      "duration_ms": 16066.456458007451,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "162",
+      "duration_ms": 10069.236874987837,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "163",
+      "duration_ms": 19115.645042038523,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "164",
+      "duration_ms": 28809.161833953112,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "165",
+      "duration_ms": 18980.135667021386,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "166",
+      "duration_ms": 21577.751041040756,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "167",
+      "duration_ms": 28842.95720793307,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "168",
+      "duration_ms": 21758.650791016407,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "169",
+      "duration_ms": 10583.145541953854,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "170",
+      "duration_ms": 18319.801999954507,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "171",
+      "duration_ms": 22008.741625002585,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "172",
+      "duration_ms": 15480.912124970928,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "173",
+      "duration_ms": 48619.94837492239,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "174",
+      "duration_ms": 42693.961333017796,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "175",
+      "duration_ms": 27235.271750018,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "176",
+      "duration_ms": 33874.5714580873,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "177",
+      "duration_ms": 26903.29195803497,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "178",
+      "duration_ms": 29865.617375005968,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "179",
+      "duration_ms": 21711.466083070263,
+      "passed": null,
+      "status": "not graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "180",
+      "duration_ms": 13757.731041056104,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "181",
+      "duration_ms": 25118.894250015728,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "182",
+      "duration_ms": 17659.20841693878,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "183",
+      "duration_ms": 17793.96541696042,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "184",
+      "duration_ms": 19377.51699995715,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "185",
+      "duration_ms": 24126.3238749234,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "186",
+      "duration_ms": 25842.700416920707,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "187",
+      "duration_ms": 36304.51487505343,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "188",
+      "duration_ms": 27739.10749994684,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "189",
+      "duration_ms": 11321.08754105866,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "190",
+      "duration_ms": 26054.041874944232,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "191",
+      "duration_ms": 21189.069875050336,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "192",
+      "duration_ms": 40997.666875016876,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "193",
+      "duration_ms": 11376.41537503805,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "194",
+      "duration_ms": 12489.48312504217,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "195",
+      "duration_ms": 19897.881707991473,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "196",
+      "duration_ms": 17321.689084055834,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "197",
+      "duration_ms": 25538.497625035234,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "198",
+      "duration_ms": 22215.44458309654,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "199",
+      "duration_ms": 22573.718708008528,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "riley",
+      "task_id": "200",
+      "duration_ms": 16882.92966701556,
+      "passed": true,
+      "status": "graded"
+    }
+  ],
+  "pilot_adaptations": [
+    "OpenAI agent and judge models recorded in run identity and grade settings",
+    "direct function tool presentation",
+    "single Memanto retrieval interface; see run identity for selected mode and retrieval budget",
+    "Memanto-only native provider hooks; auto_recall=false",
+    "published-rate memory accounting; incomplete costs remain null; packaging disabled"
+  ]
+}

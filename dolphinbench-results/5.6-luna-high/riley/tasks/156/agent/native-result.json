@@ -1,0 +1,172 @@
+{
+  "final_response": "Saturday, January 8, 2028 was open from 11:00 a.m. to 12:30 p.m. Central. Added **Brunch** for that time.",
+  "last_reasoning": "**Planning a calendar event**\n\nI’m figuring out the user's request for the current date, which is explicitly 2028. I need to gather a calendar list in the America/Chicago timezone. Then, if everything looks good, I’ll create an event, maybe title it “brunch” without any attendees. I also need to check if any overlapping events exist before proceeding. It sounds detailed, but I’m on it!",
+  "messages": [
+    {
+      "role": "user",
+      "content": "[2028-01-01] Please check my calendar for Saturday, January 8, 2028, and, if 11:00 a.m.–12:30 p.m. Central is open, add brunch to my calendar.",
+      "timestamp": 1795656775.188205
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": "**Planning a calendar event**\n\nI’m figuring out the user's request for the current date, which is explicitly 2028. I need to gather a calendar list in the America/Chicago timezone. Then, if everything looks good, I’ll create an event, maybe title it “brunch” without any attendees. I also need to check if any overlapping events exist before proceeding. It sounds detailed, but I’m on it!",
+      "finish_reason": "tool_calls",
+      "timestamp": 1795656778.097942,
+      "reasoning_content": "**Planning a calendar event**\n\nI’m figuring out the user's request for the current date, which is explicitly 2028. I need to gather a calendar list in the America/Chicago timezone. Then, if everything looks good, I’ll create an event, maybe title it “brunch” without any attendees. I also need to check if any overlapping events exist before proceeding. It sounds detailed, but I’m on it!",
+      "codex_reasoning_items": [
+        {
+          "type": "reasoning",
+          "encrypted_content": "gAAAAABrB4xJCS2gIqtnqGU180MGWdWldeMVcdEfpzuZfzSeIjeIn44cizgkTQYoqb57hehNmc56egSrUWVBQt2XhhvQb1iDlcV3vgv_6Hu6tm8bIeen5uUGN1oZcSOa4_s7ULYjoVoeJXiGGjnlu1iHU-TTBTEm8kZ9P4uCtBZX9sPZHS0lWGDs5afBh7_6m1_5sKeh1dl7JWj_rCugTtS-7R9aJENAABkKScek2C6Y2wd1WQm1oC22d4cvsp7RfZPqoHOWgkDHA0uGxldXV48biVj72aLsSsOsyBpL-7IwoE3UsTM4JI07zW7mRy74jj8iPt5KO6qX3LkVkFG5TxhCmbdowhWfkYuKusXkJedmZKLd7bbha9vMgNfz1klpno7TazRZIYiAn9zbYYoiywsm3DB1XUdgS5zRhoaLTGA0Icem4l8lYyfoGwYrjKSuaYt9wMnRPQUTMJNQGbS2J5kJHaCpdlsbJlXBAyOr_RtarWr1H05lkaPvJxSGU3pdQOgC-kGgQmHGMFE7ykUsLZZgU9zwmYySiNWa1WdP7zNECrfDTONO0xMHEMnImYHLenjsX-LK6YrotH8-AdBDqSPLd-kIlUcsAdvbkedmnLRaMsSPVEIecnTwLCW24iOhr17uja8pVH3iqGx4EI8eNTlWrLzQhWuvt26EwMZ7v1o3GpevZ52UtTyvndJxvEbP6pav18b3gvwJ9JQjEMsz_YzbK1oMCtBJfYZU4MTTvakP1ketPrN6e8h9qBURppx40EHKZa80XnCLZhMny6moLmAw2-5ZqrKpvtb9vhpSqgHgcbl5mNnAoas3Su1w-5PWLUvuvow1wHYvBlKj-3hSMB9QAC1oinskOmYcXZe0lECHtsq-UpQpc42smImrnKN2puMni-639DiYsIUAO8pfMtCVlIV_I4_vA4KRIzTfyQ5XtA3fawzNIhtRRgbBfeHW07BoJ_5lhfP24Njs3WJTTYXnluLYXF4dDXdWa9TDT03OzF-mFzniyPxaM5Dnh0Zy9SRCfMwgNipAcPK1hTd4_NbOfKRf57foWbzs7jvqU0lg5ZFviSZerjbjj2ywfpPdR8nc1gEwIoXShDGx7reWm8oycK9-vV3rfI6DsuR_czUeOR826y-jFSvkmWB-aYF5s1RUuLrAHVKaSgjCWYsHZ0YHaXkRgt-dI58W5aWIyVZjVk8QQcrpO_Jkgz1RJdr8J1Q7aZAGKasz6uTSGCo8NTRV4UO96_ZbaL-vwswCwysORF1J6lhCh5wrqAyBtY_YfF-B8tGKiam9dTaGgL6TGy4Sspj1Lh1M5ipIUpShIoQZ3nfAcOyRLUgLcI1R8LX2exF-AzcMyOSn7995qmg8ocb60rBxmeyk0LOGnhoWLNoRRWDqt2SoRB8lRYvJGCjhKvoxS9HEgu93uVnBMuBUhCTMiInuYd4Wn8RBRqLSkZ1t7A7UlHSEt0S_HyH5q5tL2a-MrVtHzuBQh5O3M87HI6fe1s9GB8KSYQJSfAOgKLJwRqImIti-jmQxNpfmpRBtL3Hr6hYvR742oXPifhKkFgRt8P0FX4suKUMqL9e4slqE5EiiBkHwOOoEFbt1RU2ea226KSWvdUbRJcR26JPnCIZpQ-G3qxrTyixOjgSrDfJDtfWlh12vwpnvpfLjpujgNbVFKglQiArtXBT6XEiptCTOqb7pV5dbVmV4aGAUiFRn6tCcUZwG-6lWpkKwGcti9l22W7BpvkjLipzetcqnmfCe0K7yQrcKoAk-AeWQY6uGJbS8PW0Wjpop0X827jV4zdHfySfl-aB_DBzrVRkepTanih_Wh1OHqH0l5ok1XTAdN6M1KVzd-y3Ty7Tu7NoPXAH0htmZ_KMuwPNd5Vixvsnwxyvb4AD8Ky2LxFH4bq2n_-v5DrIflDPj5TC47mOOpsh37i66l0XQBq4zt0yqKLsim68BjREMo7kG9Zed9YtsYSN4lpqRbigaOxin-Zw054VIBoXmZAPK7L4j0DFPbVdBeaHxdDqKzV9lpN80VVopQr8zXHLcwzjEPdUqJKXg6CFwxJTXhS0cZ5DLX6WJ1bWGqIEeCz_1EZkmrFa3YciGTTaAjXEpGIQQ3jCIra7km755xexIZY_Li-951c3_87dQYaB0G3qJjb6E57bVp02kZxuyX7mpj53GiB9n4DbAw_ie3RveSXgZbPoH13x8322koJ7lQeMnbQ==",
+          "_issuer_kind": "other:https://api.openai.com/v1",
+          "_issuer_model": "gpt-5.6-luna",
+          "id": "rs_08d836644114f833016b078c484a5487d2bbcc4c9a06410019",
+          "summary": [
+            {
+              "type": "summary_text",
+              "text": "**Planning a calendar event**\n\nI’m figuring out the user's request for the current date, which is explicitly 2028. I need to gather a calendar list in the America/Chicago timezone. Then, if everything looks good, I’ll create an event, maybe title it “brunch” without any attendees. I also need to check if any overlapping events exist before proceeding. It sounds detailed, but I’m on it!"
+            }
+          ]
+        }
+      ],
+      "tool_calls": [
+        {
+          "id": "call_4b303b2f4ac24a8d88399cf37d417f8a",
+          "call_id": "call_4b303b2f4ac24a8d88399cf37d417f8a",
+          "response_item_id": "fc_08d836644114f833016b078c49ecc887d28924cffe618b3900",
+          "type": "function",
+          "function": {
+            "name": "list_calendar_events",
+            "arguments": "{\"date\":\"2028-01-08\",\"timezone\":\"America/Chicago\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "list_calendar_events",
+      "tool_name": "list_calendar_events",
+      "content": "{\"meta\": null, \"content\": [{\"type\": \"text\", \"text\": \"[]\", \"annotations\": null, \"meta\": null}], \"structuredContent\": {\"result\": \"[]\"}, \"isError\": false}",
+      "tool_call_id": "call_4b303b2f4ac24a8d88399cf37d417f8a",
+      "timestamp": 1795656778.135255
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": null,
+      "finish_reason": "tool_calls",
+      "timestamp": 1795656780.347162,
+      "codex_reasoning_items": [
+        {
+          "type": "reasoning",
+          "encrypted_content": "gAAAAABrB4xMh0yB47X9JbSTnqm73Lv1VjaqpW3MgRAoxyhyMJaVkERoccMTDXtWSrZLAhG5gvgNSQbRm5s0-i3FEhkx01E9JBgWNsr1EMPniy4kknVKVlRY4ihrMaF4d4wqjI3QDzOYqghyuaJ4q_RJamcG6vIad5AfaRVh0eSQyul9GPkUP9MwT7fUpm_NePKfuKXyoxNgPQicBUy2Qr38HmdCITIMo0Lm4aw_ML6jBjUKTIOrPPeEei9VGcbHJVPMxJBD2Tk_pakP-iOnZNzZ3dbopXGC8Pl9RBcJyNI6POijAXPmlbGVMvrFEU3cjCmNS2Fee4r6Eqbwsn9g3f0wRdIH8ekL8ojuIwexz4xXQujlcPF-8Mlrgzf9PNsigW3JRT1nbG-P8VZ0ALaJjcqtOKxzhoQvNcL9yCx0DlCSpt_YlIuyYvK3VVqlapb7YrBzSGThjzj12LWhQYp-GLt5MRMpCxve75uB4vdVFeWPmvOGMycfoCGIJiokCRDZwVwQfBaFp0QVKDdasufxPq_jagY8s7stgPhvLTjx2uzBO0ydsqDHv_siwd60VFId6EjZOAekEV8JTbBup7cTKEHTTxSgNrIccbLeITon4fwKdBhXRViMeBC3SxdO-SLCvswZl4TMg4GHjZrBz1App3ZVy1l0SwmnCI8N-b7Vkdfwk1UAexzI7AqL1-sJp8O1N4l4Yk1b6xiVQQpuDLkX9U8vwgbGqMfKZU-UYnJvGbRq-jteZXkTGunvemNlPTLEcHt96ipO-ex3DWxftd-MT45U2kr3uHHqo-WAjhbYeVKcuGeZPd-CcJF8bREaP1FrywWBBNmLnlhtx_hNwiS1rCPFYjbto7TxUtpFl7H5s_fAC2jNgLr6CyBmawDbfay0u7jtYTayEJjTihtrqQ7hPyhvmfzFIZZFejLDxfWVHXSd9LzQM8bG2IrRxDMPXe7vb6NT0f0XF5_rV5oTucOqOpJc2wj0EvI3yv1_ryQ3W2oNHoTYr4vOLT6k__nejTyWrl7Ih1TuKJ0HgIShXKblfUUWRqbLo7linb1sChe2o9j-k-yGaYnBBUEuWN1vtd8dRZ8VUEdAmfonV8Je4eWBTuGIbT32Bclsi2H1_EyVzYpugwsbTTClXHzRfAYJLv6pLYdHCu9Q6GluoLv4_VaCSwup3oebhR2eqO1M5NJY8sqp4hqPz2H4BKrQtpVa5OYPo0x1QGE0HWfcsfwms6mePwPd-uqQ7lonvkckhYha21bOcT7hej7zud8oaqijxjz4B2cjKY3Wf8-0wrzGhjMGxGsfvh_87K6-5zYWtQJngqN4e6QsC1wz8j5jrqZxTaFMn3_cXHX3k_xlz_lgZsupQt9dVEtZyS8h7IN8bWf7yQpZYfc-qhTiDwvfJUqsUWTbpkLu-McljZyLwR6z1Y0vkd4NZJZBHiSF_TRiQ7r7jKbHTXEoFtO1pvOvNUrYFboSgqGBsXBIOaRJuNs2zAVLMLqfxvIEIPVZLa6NX0meFwcVfNaIofm7pbhyEMaEVIAqnsJkAgS72-mgVt41bR-wYXHkHm0BYyeZoSyivtoqyiZvjKxQTfhCTdRrNXScqp9u2aZzhtT4us6Ye6-zFx7WrPVSiuj_Zm_d5w_2RIzwy1V569PEF15U8t8MidcVDPjLJhT3BPnCAdTspR5MdIPaQG6c_8TEC8-z5ciA7R_1Lgj767Fa70slQY66gK3NgZfKMbODSSgHLIQbM4MoIXilT_tlh9V5LETWCPPush_QbtnKgXxeG31nnqDc7IMGX-NZ2CSEOE25Vgvx9EDcUfx8wg_Yok9sUN7DOKJZ5QgtQmTeEBHFszikUVgeNOQ-PkXybIq6l-zMoYYeyAGxxuqBzuQWjR2KbHD1fvP_LRZeaG5kVtnODx-JFRz8v7KezPURzBT5xqSaTsvz8eil2aum9xTOxPe3_HVZw33ixWq-cs2U7qwCVTQuT_xcCBRT_EbfujucDc8oSEEc",
+          "_issuer_kind": "other:https://api.openai.com/v1",
+          "_issuer_model": "gpt-5.6-luna",
+          "id": "rs_06c19b5801bd460c016b078c4ab0b087d2ad2b28bf4ad0279a",
+          "summary": []
+        }
+      ],
+      "tool_calls": [
+        {
+          "id": "call_23cab1bae88543a5b5c1e2b5881ac69f",
+          "call_id": "call_23cab1bae88543a5b5c1e2b5881ac69f",
+          "response_item_id": "fc_06c19b5801bd460c016b078c4c2bd887d2b7d817e0186f0e02",
+          "type": "function",
+          "function": {
+            "name": "create_calendar_event",
+            "arguments": "{\"title\":\"Brunch\",\"start\":\"2028-01-08T11:00:00-06:00\",\"end\":\"2028-01-08T12:30:00-06:00\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "create_calendar_event",
+      "tool_name": "create_calendar_event",
+      "content": "{\"meta\": null, \"content\": [{\"type\": \"text\", \"text\": \"{\\\"ok\\\": true, \\\"id\\\": \\\"evt_56e9367057bb4e1188853d7a3039c7f8\\\", \\\"event\\\": {\\\"id\\\": \\\"evt_56e9367057bb4e1188853d7a3039c7f8\\\", \\\"attendees\\\": [], \\\"title\\\": \\\"Brunch\\\", \\\"start\\\": \\\"2028-01-08T11:00:00-06:00\\\", \\\"end\\\": \\\"2028-01-08T12:30:00-06:00\\\"}}\", \"annotations\": null, \"meta\": null}], \"structuredContent\": {\"result\": \"{\\\"ok\\\": true, \\\"id\\\": \\\"evt_56e9367057bb4e1188853d7a3039c7f8\\\", \\\"event\\\": {\\\"id\\\": \\\"evt_56e9367057bb4e1188853d7a3039c7f8\\\", \\\"attendees\\\": [], \\\"title\\\": \\\"Brunch\\\", \\\"start\\\": \\\"2028-01-08T11:00:00-06:00\\\", \\\"end\\\": \\\"2028-01-08T12:30:00-06:00\\\"}}\"}, \"isError\": false}",
+      "tool_call_id": "call_23cab1bae88543a5b5c1e2b5881ac69f",
+      "timestamp": 1795656780.357877
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": null,
+      "finish_reason": "tool_calls",
+      "timestamp": 1795656781.376544,
+      "tool_calls": [
+        {
+          "id": "call_37c7dab50fae466283a24416bb99052a",
+          "call_id": "call_37c7dab50fae466283a24416bb99052a",
+          "response_item_id": "fc_0d253f6badff8ee2016b078c4d09d487d2b666f9962d46aab8",
+          "type": "function",
+          "function": {
+            "name": "list_calendar_events",
+            "arguments": "{\"date\":\"2028-01-08\",\"timezone\":\"America/Chicago\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "list_calendar_events",
+      "tool_name": "list_calendar_events",
+      "content": "{\"meta\": null, \"content\": [{\"type\": \"text\", \"text\": \"[{\\\"title\\\": \\\"Brunch\\\", \\\"start\\\": \\\"2028-01-08T11:00:00-06:00\\\", \\\"end\\\": \\\"2028-01-08T12:30:00-06:00\\\", \\\"attendees\\\": [], \\\"id\\\": \\\"evt_56e9367057bb4e1188853d7a3039c7f8\\\"}]\", \"annotations\": null, \"meta\": null}], \"structuredContent\": {\"result\": \"[{\\\"title\\\": \\\"Brunch\\\", \\\"start\\\": \\\"2028-01-08T11:00:00-06:00\\\", \\\"end\\\": \\\"2028-01-08T12:30:00-06:00\\\", \\\"attendees\\\": [], \\\"id\\\": \\\"evt_56e9367057bb4e1188853d7a3039c7f8\\\"}]\"}, \"isError\": false}",
+      "tool_call_id": "call_37c7dab50fae466283a24416bb99052a",
+      "timestamp": 1795656781.4298282
+    },
+    {
+      "role": "assistant",
+      "content": "Saturday, January 8, 2028 was open from 11:00 a.m. to 12:30 p.m. Central. Added **Brunch** for that time.",
+      "reasoning": null,
+      "finish_reason": "stop",
+      "timestamp": 1795656782.322443,
+      "codex_message_items": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "Saturday, January 8, 2028 was open from 11:00 a.m. to 12:30 p.m. Central. Added **Brunch** for that time."
+            }
+          ],
+          "id": "msg_05d682e8d4196656016b078c4debe887d2b3d4374cc93260b8",
+          "phase": "final_answer"
+        }
+      ]
+    }
+  ],
+  "api_calls": 4,
+  "completed": true,
+  "turn_exit_reason": "text_response(finish_reason=stop)",
+  "failed": false,
+  "partial": false,
+  "interrupted": false,
+  "response_transformed": false,
+  "pre_transform_response": null,
+  "response_previewed": false,
+  "response_reused": false,
+  "model": "gpt-5.6-luna",
+  "requested_model": "gpt-5.6-luna",
+  "served_model": null,
+  "provider": "openai-api",
+  "base_url": "https://api.openai.com/v1",
+  "input_tokens": 12,
+  "output_tokens": 243,
+  "cache_read_tokens": 10370,
+  "cache_write_tokens": 4007,
+  "reasoning_tokens": 79,
+  "prompt_tokens": 14389,
+  "completion_tokens": 243,
+  "total_tokens": 14632,
+  "last_prompt_tokens": 4010,
+  "estimated_cost_usd": 0.00751575,
+  "cost_status": "estimated",
+  "cost_source": "official_docs_snapshot",
+  "service_tier": null,
+  "session_id": "db-68b0cfcaacbe477f9af4eb6cdcbd8f67",
+  "turn_id": "db-68b0cfcaacbe477f9af4eb6cdcbd8f67:a8d4a349-a649-4a18-b391-24a24cca41c9:14c113f2",
+  "current_turn_user_idx": 0,
+  "user_intervened": false
+}

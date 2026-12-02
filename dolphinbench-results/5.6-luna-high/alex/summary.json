@@ -1,0 +1,1455 @@
+{
+  "selected_tasks": 200,
+  "graded_tasks": 200,
+  "passed_tasks": 157,
+  "task_accuracy": 0.785,
+  "accuracy_denominator": "graded tasks; incomplete runs are not final benchmark results",
+  "median_task_latency_ms": 17347.70972901606,
+  "costs": {
+    "ingestion": {
+      "agent_usd": null,
+      "total_cost_usd": null,
+      "moorcheh_usd": null,
+      "status": "unavailable",
+      "reason": "Adopted prior memory; ingestion accounting not established"
+    },
+    "tests": {
+      "agent_usd": 8.18988905,
+      "total_cost_usd": null,
+      "moorcheh_usd": null,
+      "answer_only_estimate_usd": null,
+      "observed_answer_tool_requests": 0,
+      "combined_recorded_scope_usd": null,
+      "memory_pricing": {
+        "phase": "tests",
+        "agent_cost_records": 200,
+        "recorded_agent_usd": 8.18988905,
+        "known_agent_subtotal_usd": 8.18988905,
+        "observed_answer_tool_requests": 0,
+        "worker_event_files": 200,
+        "answer_only_scenario_usd": null,
+        "answer_only_scenario_assumption": "Set memory_answer_tier to the confirmed Memanto answering model tier; no tier is guessed",
+        "memory_list_price_usd": null,
+        "memory_breakdown": null,
+        "combined_recorded_scope_usd": null,
+        "total_cost_usd": null,
+        "status": "partial: agent retries/auxiliary coverage remains unaudited; not a submission phase total",
+        "pricing_source": "https://docs.moorcheh.ai/guides/pricing",
+        "pricing_reviewed": "2026-10-29",
+        "currency": "USD",
+        "basis": "published-rate estimates, not actual invoiced charges"
+      },
+      "status": "partial",
+      "reason": "Published-rate memory estimates; complete backend usage requires provider-confirmed counts. Agent retries/auxiliary coverage remains unaudited."
+    }
+  },
+  "tasks": [
+    {
+      "persona": "alex",
+      "task_id": "001",
+      "duration_ms": 16664.1457080259,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "002",
+      "duration_ms": 21284.865790978074,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "003",
+      "duration_ms": 17356.07662500115,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "004",
+      "duration_ms": 22169.2824580241,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "005",
+      "duration_ms": 21690.829875005875,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "006",
+      "duration_ms": 20953.73979199212,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "007",
+      "duration_ms": 35617.73466703016,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "008",
+      "duration_ms": 12866.80408398388,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "009",
+      "duration_ms": 23404.576290980913,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "010",
+      "duration_ms": 9660.54587502731,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "011",
+      "duration_ms": 9362.482374999672,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "012",
+      "duration_ms": 14591.416415991262,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "013",
+      "duration_ms": 27436.09945802018,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "014",
+      "duration_ms": 14695.392374997027,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "015",
+      "duration_ms": 13923.391000018455,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "016",
+      "duration_ms": 19051.425167010166,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "017",
+      "duration_ms": 10143.542625010014,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "018",
+      "duration_ms": 14409.870541014243,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "019",
+      "duration_ms": 18094.705416995566,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "020",
+      "duration_ms": 17219.200125022326,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "021",
+      "duration_ms": 15975.141666014679,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "022",
+      "duration_ms": 18052.56483401172,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "023",
+      "duration_ms": 18102.779000008013,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "024",
+      "duration_ms": 20504.943207954057,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "025",
+      "duration_ms": 14394.062125007622,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "026",
+      "duration_ms": 14328.52391700726,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "027",
+      "duration_ms": 18427.0487499889,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "028",
+      "duration_ms": 11842.594583984464,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "029",
+      "duration_ms": 12862.876750004943,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "030",
+      "duration_ms": 31910.267499973997,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "031",
+      "duration_ms": 24123.6952089821,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "032",
+      "duration_ms": 16693.850457959343,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "033",
+      "duration_ms": 18200.779458973557,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "034",
+      "duration_ms": 19239.33287500404,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "035",
+      "duration_ms": 60504.31795895565,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "036",
+      "duration_ms": 17859.337375033647,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "037",
+      "duration_ms": 14345.012709032744,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "038",
+      "duration_ms": 6708.2196670235135,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "039",
+      "duration_ms": 25816.5617500199,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "040",
+      "duration_ms": 14032.245209033135,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "041",
+      "duration_ms": 13422.248416987713,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "042",
+      "duration_ms": 21238.35791699821,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "043",
+      "duration_ms": 21389.44966602139,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "044",
+      "duration_ms": 13552.980709006079,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "045",
+      "duration_ms": 23312.777040991932,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "046",
+      "duration_ms": 11302.122916968074,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "047",
+      "duration_ms": 12076.968290959485,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "048",
+      "duration_ms": 23696.91783300368,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "049",
+      "duration_ms": 24265.6324999989,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "050",
+      "duration_ms": 16755.44016697677,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "051",
+      "duration_ms": 19966.37862501666,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "052",
+      "duration_ms": 16324.445000034757,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "053",
+      "duration_ms": 21209.72687500762,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "054",
+      "duration_ms": 16508.134459028952,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "055",
+      "duration_ms": 12176.430999999866,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "056",
+      "duration_ms": 15807.094875024632,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "057",
+      "duration_ms": 12460.603708983399,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "058",
+      "duration_ms": 15519.44000000367,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "059",
+      "duration_ms": 20643.64858402405,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "060",
+      "duration_ms": 17646.385208005086,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "061",
+      "duration_ms": 16618.68479201803,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "062",
+      "duration_ms": 24148.055083001964,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "063",
+      "duration_ms": 18316.532666038256,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "064",
+      "duration_ms": 10383.591707970481,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "065",
+      "duration_ms": 16232.064582989551,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "066",
+      "duration_ms": 9161.926083965227,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "067",
+      "duration_ms": 17339.34283303097,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "068",
+      "duration_ms": 21799.730625003576,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "069",
+      "duration_ms": 14101.553665997926,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "070",
+      "duration_ms": 29074.8306249734,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "071",
+      "duration_ms": 20347.93983399868,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "072",
+      "duration_ms": 10276.671250001527,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "073",
+      "duration_ms": 28841.393000038806,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "074",
+      "duration_ms": 20607.0477499743,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "075",
+      "duration_ms": 14313.656874990556,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "076",
+      "duration_ms": 20570.48599998234,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "077",
+      "duration_ms": 12970.67683399655,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "078",
+      "duration_ms": 10300.267832993995,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "079",
+      "duration_ms": 8614.064791996498,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "080",
+      "duration_ms": 12149.04808398569,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "081",
+      "duration_ms": 13728.158415993676,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "082",
+      "duration_ms": 17520.9177910001,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "083",
+      "duration_ms": 18804.695250000805,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "084",
+      "duration_ms": 19087.62474998366,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "085",
+      "duration_ms": 20149.794958997518,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "086",
+      "duration_ms": 16105.220708996058,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "087",
+      "duration_ms": 12463.451874966267,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "088",
+      "duration_ms": 31649.850833055098,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "089",
+      "duration_ms": 18042.188083054498,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "090",
+      "duration_ms": 23216.62954200292,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "091",
+      "duration_ms": 8043.017207994126,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "092",
+      "duration_ms": 9078.485000005458,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "093",
+      "duration_ms": 28168.667000019923,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "094",
+      "duration_ms": 24254.73545800196,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "095",
+      "duration_ms": 11424.951374996454,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "096",
+      "duration_ms": 22561.296625004616,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "097",
+      "duration_ms": 13135.558791982476,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "098",
+      "duration_ms": 53710.84545797203,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "099",
+      "duration_ms": 17393.843374971766,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "100",
+      "duration_ms": 15470.794791996013,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "101",
+      "duration_ms": 18617.194124963135,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "102",
+      "duration_ms": 16637.065584014636,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "103",
+      "duration_ms": 17984.149374999106,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "104",
+      "duration_ms": 17445.419542025775,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "105",
+      "duration_ms": 33375.28812501114,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "106",
+      "duration_ms": 16864.37254102202,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "107",
+      "duration_ms": 14483.925416949205,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "108",
+      "duration_ms": 18027.234832989052,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "109",
+      "duration_ms": 12525.735916977283,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "110",
+      "duration_ms": 8709.547250007745,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "111",
+      "duration_ms": 19100.69041699171,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "112",
+      "duration_ms": 14713.624875003006,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "113",
+      "duration_ms": 15197.083582985215,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "114",
+      "duration_ms": 22760.25504199788,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "115",
+      "duration_ms": 27510.613291990012,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "116",
+      "duration_ms": 25427.524083002936,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "117",
+      "duration_ms": 15654.002916009631,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "118",
+      "duration_ms": 12264.28616704652,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "119",
+      "duration_ms": 12518.81387497997,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "120",
+      "duration_ms": 20927.397082967218,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "121",
+      "duration_ms": 10214.25066597294,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "122",
+      "duration_ms": 13724.227250029799,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "123",
+      "duration_ms": 14652.945165988058,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "124",
+      "duration_ms": 8846.607874962501,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "125",
+      "duration_ms": 20153.267084038816,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "126",
+      "duration_ms": 15537.838916992769,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "127",
+      "duration_ms": 17313.136249955278,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "128",
+      "duration_ms": 30159.991792053916,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "129",
+      "duration_ms": 23669.964833010454,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "130",
+      "duration_ms": 17429.007708036806,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "131",
+      "duration_ms": 16363.48804202862,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "132",
+      "duration_ms": 15017.591541982256,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "133",
+      "duration_ms": 15829.378791968338,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "134",
+      "duration_ms": 19944.50174999656,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "135",
+      "duration_ms": 22718.04891701322,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "136",
+      "duration_ms": 24325.34612499876,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "137",
+      "duration_ms": 19014.421375002712,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "138",
+      "duration_ms": 20710.475375002716,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "139",
+      "duration_ms": 29926.916041993536,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "140",
+      "duration_ms": 18032.391666958574,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "141",
+      "duration_ms": 13125.659874989651,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "142",
+      "duration_ms": 33222.464375023264,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "143",
+      "duration_ms": 13622.807874984574,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "144",
+      "duration_ms": 9817.456334014423,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "145",
+      "duration_ms": 13943.37612495292,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "146",
+      "duration_ms": 23140.573333017528,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "147",
+      "duration_ms": 15957.813041983172,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "148",
+      "duration_ms": 12744.13516704226,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "149",
+      "duration_ms": 17717.05895802006,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "150",
+      "duration_ms": 18691.4985839976,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "151",
+      "duration_ms": 24941.00004201755,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "152",
+      "duration_ms": 21689.969083992764,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "153",
+      "duration_ms": 38962.28637499735,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "154",
+      "duration_ms": 17161.363082996104,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "155",
+      "duration_ms": 11240.562708000652,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "156",
+      "duration_ms": 26315.5112080276,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "157",
+      "duration_ms": 18689.422083029058,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "158",
+      "duration_ms": 19122.353874961846,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "159",
+      "duration_ms": 29482.97695798101,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "160",
+      "duration_ms": 22584.89879098488,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "161",
+      "duration_ms": 15903.7578330026,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "162",
+      "duration_ms": 16287.343208969105,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "163",
+      "duration_ms": 13981.869834009558,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "164",
+      "duration_ms": 12556.894625013229,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "165",
+      "duration_ms": 16016.031250008382,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "166",
+      "duration_ms": 8231.771042046603,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "167",
+      "duration_ms": 16761.76729198778,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "168",
+      "duration_ms": 13425.962457957212,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "169",
+      "duration_ms": 9538.901833991986,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "170",
+      "duration_ms": 12604.200166999362,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "171",
+      "duration_ms": 13572.349958005361,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "172",
+      "duration_ms": 21259.603499958757,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "173",
+      "duration_ms": 18235.847542004194,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "174",
+      "duration_ms": 22038.54312497424,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "175",
+      "duration_ms": 12562.040833989158,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "176",
+      "duration_ms": 17305.22675003158,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "177",
+      "duration_ms": 7915.142499958165,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "178",
+      "duration_ms": 19953.293874976225,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "179",
+      "duration_ms": 12065.531000029296,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "180",
+      "duration_ms": 14986.39675002778,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "181",
+      "duration_ms": 17709.01374996174,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "182",
+      "duration_ms": 14468.421915953513,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "183",
+      "duration_ms": 24485.518916975707,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "184",
+      "duration_ms": 24313.572333019692,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "185",
+      "duration_ms": 18952.571540954523,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "186",
+      "duration_ms": 19144.444542005658,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "187",
+      "duration_ms": 21234.438666026108,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "188",
+      "duration_ms": 7794.321374967694,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "189",
+      "duration_ms": 26156.72791702673,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "190",
+      "duration_ms": 13075.209083035588,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "191",
+      "duration_ms": 15024.572500027716,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "192",
+      "duration_ms": 11894.273167010397,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "193",
+      "duration_ms": 19754.954915959388,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "194",
+      "duration_ms": 28289.936333021615,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "195",
+      "duration_ms": 19655.381250020582,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "196",
+      "duration_ms": 22396.425041020848,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "197",
+      "duration_ms": 16397.457667044364,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "198",
+      "duration_ms": 18489.882041991223,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "199",
+      "duration_ms": 20388.228291005362,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "alex",
+      "task_id": "200",
+      "duration_ms": 13956.62812498631,
+      "passed": true,
+      "status": "graded"
+    }
+  ],
+  "pilot_adaptations": [
+    "OpenAI agent and judge models recorded in run identity and grade settings",
+    "direct function tool presentation",
+    "single Memanto retrieval interface; see run identity for selected mode and retrieval budget",
+    "Memanto-only native provider hooks; auto_recall=false",
+    "published-rate memory accounting; incomplete costs remain null; packaging disabled"
+  ]
+}

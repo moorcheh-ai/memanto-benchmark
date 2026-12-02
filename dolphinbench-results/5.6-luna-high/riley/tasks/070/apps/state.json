@@ -1,0 +1,20 @@
+{
+  "docs": [
+    {
+      "id": "doc_4f591f7725ec40fc9f00077af5bedde7",
+      "title": "Archive: Parallel churn investigation and pricing-page experiment decision \u2014 2023-02-09",
+      "body": "# Decision archive\n\n**Decision date:** February 9, 2023\n\nThe churn investigation and pricing-page experiment would run on parallel tracks, not in sequence. The churn work continued immediately; the pricing-page experiment was planned for design in late February, launch in the first week of March, and an approximately three-week run.\n\n**Decision:** Keep the workstreams separate so the pricing-page effort does not delay the churn investigation or get treated as an explanation for the mid-segment churn signal.",
+      "folder": "default",
+      "created_at": "2026-11-26T00:55:15.145312Z",
+      "url": "https://docs.mock/doc_4f591f7725ec40fc9f00077af5bedde7"
+    }
+  ],
+  "slack_log": [
+    {
+      "id": "send_slack_message_087d1174c29c4dc8af218b86b3a17487",
+      "channel": "#growth-investigations",
+      "message": "Archived the Feb 9, 2023 decision to run the churn investigation and pricing-page experiment on parallel tracks: https://docs.mock/doc_4f591f7725ec40fc9f00077af5bedde7",
+      "sent_at": "2026-11-26T00:55:17.699456Z"
+    }
+  ]
+}

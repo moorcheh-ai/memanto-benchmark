@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_ba9652b1d4da4520bdc5d764b2ba2366",
+      "title": "Expansion nudge evidence trajectory \u2014 2028 planning",
+      "body": "# Expansion nudge evidence trajectory\n\n- **Design \u2014 May 21, 2023:** `EXP-2023-05-expansion-nudge` targeted retained mid-segment v2 accounts with 75\u2013200 seats. The in-product prompt appeared at day 60, with expansion MRR per account as the outcome and a success bar of **+$8 per account**. The `expansion_nudge_60d_v1` flag started at **25%**; the planned window was two weeks if the power calculation held.\n\n- **First weekly observation \u2014 June 1:** Treatment was approximately **+$4 expansion MRR/account**, but the total sample was only **n=92**. The result was explicitly too small to interpret as evidence for a significance or ship decision, although PostHog matched the warehouse. The team left the test unchanged\u2014no rollout reaction, no copy change\u2014and decided to collect **two more weeks of data**. Subsequent reads continued to keep the flag at 25% and split the analysis by integration depth and active-admin activity.\n\n- **Maturing read:** At n=248, treatment was about **+$5.70/account** (p=0.21), still below the bar, with lift concentrated among accounts with at least three integrations and two active admins. By June 22, n=372, the aggregate was **+$6.10/account**; the high-depth slice was **+$13.20**, while the low-depth slice was only **+$0.60**. This pointed to behavior readiness, not a general day-60 effect.\n\n- **Final conclusion \u2014 June 29:** At n=392, aggregate lift was about **+$6.20/account** (p=0.16), below the +$8 bar. The blanket day-60 hypothesis was therefore **inconclusive**. The useful carry-forward was a behavior-based Expansion Assist exploration for retained-mid accounts with integration depth, active-admin activity, and signs of a usage ceiling\u2014not a claim that the original nudge worked broadly.\n\n- **Rollout boundary:** Do not widen the old flag or treat the high-depth slice as a rollout, forecast, or pipeline-credit basis. The original experiment was not a blanket rollout; lingering exposure was later rolled back to **0%**. Any follow-on must be a separately designed, behavior-gated exploration.",
+      "folder": "Growth",
+      "created_at": "2026-11-26T00:54:43.214730Z",
+      "url": "https://docs.mock/doc_ba9652b1d4da4520bdc5d764b2ba2366"
+    }
+  ]
+}

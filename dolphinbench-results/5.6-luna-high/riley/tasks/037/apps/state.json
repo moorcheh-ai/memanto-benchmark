@@ -1,0 +1,20 @@
+{
+  "docs": [
+    {
+      "id": "doc_f633f9ea9d104b11a03c9e8aba4ec4a6",
+      "title": "April 25 third post-ship mid-segment cohort \u2014 week-1 retention",
+      "body": "# April 25 third post-ship mid-segment cohort\n\n**Metric:** Week-1 retention vs baseline\n\n**Result:** +3.4 percentage points\n\n**Cohort date:** April 25, 2023",
+      "folder": "archive",
+      "created_at": "2026-11-26T00:42:16.235730Z",
+      "url": "https://docs.mock/doc_f633f9ea9d104b11a03c9e8aba4ec4a6"
+    }
+  ],
+  "slack_log": [
+    {
+      "id": "send_slack_message_76b05be46fac4f79a848d8c8c5901776",
+      "channel": "#growth-investigations",
+      "message": "April 25 third post-ship mid-segment cohort archive card \u2014 week-1 retention was +3.4 percentage points vs baseline: https://docs.mock/doc_f633f9ea9d104b11a03c9e8aba4ec4a6",
+      "sent_at": "2026-11-26T00:42:18.450237Z"
+    }
+  ]
+}

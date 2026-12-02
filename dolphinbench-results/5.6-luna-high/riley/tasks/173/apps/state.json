@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_1992b411c9d54046a857067ff085c3f7",
+      "title": "Expansion Assist cohort comparison \u2014 Q1 vs Jul\u2013Sep 2026",
+      "body": "[2028-01-01] Historical entry \u2014 Q1 2026\n\n- Period: Q1 2026.\n- Denominator: 12 actual Expansion Assist exposures with complete 45-day outcome windows.\n- Complete-window status: Complete for all 12 included exposures; immature windows were excluded.\n- Help-or-options requests: 4 of 12 (33.3%).\n- Expansions: 2 of 12 (16.7%).\n- Customer Success exclusion: No included account had active Customer Success adoption or renewal work at exposure.\n- Randomized comparison: No. The evidence did not include a randomized treatment/control comparison.\n- Interpretation: The request and expansion rates are observed descriptive rates among exposed, eligibility-qualified accounts. They do not estimate causal lift, show that Expansion Assist caused either outcome, or support a direct period-over-period performance claim.\n\n[2028-01-01] Historical entry \u2014 Jul\u2013Sep 2026\n\n- Period: July\u2013September 2026.\n- Denominator: 16 actual Expansion Assist exposures with complete 45-day outcome windows.\n- Complete-window status: Complete for all 16 included exposures.\n- Help-or-options requests: 6 of 16 (37.5%).\n- Expansions: 4 of 16 (25.0%).\n- Customer Success exclusion: No included account had active Customer Success adoption or renewal work at exposure.\n- Randomized comparison: No. The evidence did not include a randomized treatment/control comparison.\n- Interpretation: The request and expansion rates are observed descriptive rates among exposed, eligibility-qualified accounts. They may reflect cohort composition, timing, and other concurrent differences; they cannot be read as causal lift, as the effect of prompting, or as proof that the Jul\u2013Sep rates were higher because of Expansion Assist.\n\nComparison boundary: Q1 and Jul\u2013Sep are kept as separate historical cohorts. The observed rates are not a randomized comparison between periods, so their difference is descriptive and not an estimate of a causal change in Expansion Assist performance.",
+      "folder": "default",
+      "created_at": "2026-12-01T19:15:37.480537Z",
+      "url": "https://docs.mock/doc_1992b411c9d54046a857067ff085c3f7"
+    }
+  ]
+}

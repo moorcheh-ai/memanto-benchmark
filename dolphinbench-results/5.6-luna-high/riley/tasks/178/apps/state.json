@@ -1,0 +1,10 @@
+{
+  "slack_dm_log": [
+    {
+      "id": "send_slack_dm_4c04813612004589852c6c6934c9ac8e",
+      "user": "ines",
+      "message": "Hi Ines \u2014 for January, could you do a focused refresh of the Helio Start lifecycle-fork map? Please revisit the three retained-mid assumptions you previously flagged: (1) the sequence assumes a multi-admin invite path, (2) the integration owner already has enough permission context, and (3) upgrade or team-use language arrives before simple self-serve workspaces understand imports and billing. Keep this to a map refresh and assumption check, not a wholesale lifecycle redesign.",
+      "sent_at": "2026-12-01T19:18:47.696005Z"
+    }
+  ]
+}

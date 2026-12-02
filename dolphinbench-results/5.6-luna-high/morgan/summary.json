@@ -1,0 +1,1455 @@
+{
+  "selected_tasks": 200,
+  "graded_tasks": 200,
+  "passed_tasks": 177,
+  "task_accuracy": 0.885,
+  "accuracy_denominator": "graded tasks; incomplete runs are not final benchmark results",
+  "median_task_latency_ms": 16572.15677102795,
+  "costs": {
+    "ingestion": {
+      "agent_usd": null,
+      "total_cost_usd": null,
+      "moorcheh_usd": null,
+      "status": "unavailable",
+      "reason": "Adopted prior memory; ingestion accounting not established"
+    },
+    "tests": {
+      "agent_usd": 9.83301945,
+      "total_cost_usd": null,
+      "moorcheh_usd": null,
+      "answer_only_estimate_usd": null,
+      "observed_answer_tool_requests": 0,
+      "combined_recorded_scope_usd": null,
+      "memory_pricing": {
+        "phase": "tests",
+        "agent_cost_records": 200,
+        "recorded_agent_usd": 9.83301945,
+        "known_agent_subtotal_usd": 9.83301945,
+        "observed_answer_tool_requests": 0,
+        "worker_event_files": 200,
+        "answer_only_scenario_usd": null,
+        "answer_only_scenario_assumption": "Set memory_answer_tier to the confirmed Memanto answering model tier; no tier is guessed",
+        "memory_list_price_usd": null,
+        "memory_breakdown": null,
+        "combined_recorded_scope_usd": null,
+        "total_cost_usd": null,
+        "status": "partial: agent retries/auxiliary coverage remains unaudited; not a submission phase total",
+        "pricing_source": "https://docs.moorcheh.ai/guides/pricing",
+        "pricing_reviewed": "2026-10-29",
+        "currency": "USD",
+        "basis": "published-rate estimates, not actual invoiced charges"
+      },
+      "status": "partial",
+      "reason": "Published-rate memory estimates; complete backend usage requires provider-confirmed counts. Agent retries/auxiliary coverage remains unaudited."
+    }
+  },
+  "tasks": [
+    {
+      "persona": "morgan",
+      "task_id": "001",
+      "duration_ms": 22255.43620798271,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "002",
+      "duration_ms": 21678.739207971375,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "003",
+      "duration_ms": 14216.578166000545,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "004",
+      "duration_ms": 20853.58662501676,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "005",
+      "duration_ms": 18420.37549999077,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "006",
+      "duration_ms": 32093.45512499567,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "007",
+      "duration_ms": 24045.007084030658,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "008",
+      "duration_ms": 15669.494000030681,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "009",
+      "duration_ms": 24060.503874963615,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "010",
+      "duration_ms": 30831.583000021055,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "011",
+      "duration_ms": 33395.063458010554,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "012",
+      "duration_ms": 19245.18975004321,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "013",
+      "duration_ms": 23404.305125004612,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "014",
+      "duration_ms": 18914.801792008802,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "015",
+      "duration_ms": 14483.1817499944,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "016",
+      "duration_ms": 13309.866500028875,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "017",
+      "duration_ms": 16821.872417000122,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "018",
+      "duration_ms": 14194.693583995104,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "019",
+      "duration_ms": 23827.210832969286,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "020",
+      "duration_ms": 25049.108000006527,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "021",
+      "duration_ms": 16755.575082963333,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "022",
+      "duration_ms": 13833.077125018463,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "023",
+      "duration_ms": 9734.087290999014,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "024",
+      "duration_ms": 27107.152084005065,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "025",
+      "duration_ms": 12624.797250027768,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "026",
+      "duration_ms": 10542.712667025626,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "027",
+      "duration_ms": 9615.306375024375,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "028",
+      "duration_ms": 10647.99862500513,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "029",
+      "duration_ms": 12845.827332988847,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "030",
+      "duration_ms": 11887.636416009627,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "031",
+      "duration_ms": 12911.723292025272,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "032",
+      "duration_ms": 12363.623000041116,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "033",
+      "duration_ms": 12251.13849999616,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "034",
+      "duration_ms": 12050.684624991845,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "035",
+      "duration_ms": 23691.19716703426,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "036",
+      "duration_ms": 17778.722708986606,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "037",
+      "duration_ms": 18089.467375015374,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "038",
+      "duration_ms": 17836.627250013407,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "039",
+      "duration_ms": 19015.492999984417,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "040",
+      "duration_ms": 17029.16237496538,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "041",
+      "duration_ms": 15781.29233297659,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "042",
+      "duration_ms": 26051.061125006527,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "043",
+      "duration_ms": 23506.354124983773,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "044",
+      "duration_ms": 21637.59850000497,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "045",
+      "duration_ms": 17849.882459035143,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "046",
+      "duration_ms": 12539.1999160056,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "047",
+      "duration_ms": 10780.359666969161,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "048",
+      "duration_ms": 10163.898332975805,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "049",
+      "duration_ms": 19634.461665991694,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "050",
+      "duration_ms": 15929.208208050113,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "051",
+      "duration_ms": 14619.009208981879,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "052",
+      "duration_ms": 14476.079875021242,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "053",
+      "duration_ms": 23743.56487498153,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "054",
+      "duration_ms": 16578.005792049225,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "055",
+      "duration_ms": 19654.95562501019,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "056",
+      "duration_ms": 15408.331334008835,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "057",
+      "duration_ms": 12924.251832999289,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "058",
+      "duration_ms": 12288.47324999515,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "059",
+      "duration_ms": 20708.72670796234,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "060",
+      "duration_ms": 13797.66733298311,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "061",
+      "duration_ms": 13200.956250017043,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "062",
+      "duration_ms": 16481.934582989197,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "063",
+      "duration_ms": 22779.856875014957,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "064",
+      "duration_ms": 15609.287332976237,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "065",
+      "duration_ms": 14470.01991700381,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "066",
+      "duration_ms": 15854.314458032604,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "067",
+      "duration_ms": 16387.159041012637,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "068",
+      "duration_ms": 26017.18620903557,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "069",
+      "duration_ms": 20108.59383305069,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "070",
+      "duration_ms": 12704.756458988413,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "071",
+      "duration_ms": 11293.19412499899,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "072",
+      "duration_ms": 27716.652749979403,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "073",
+      "duration_ms": 28559.575207997113,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "074",
+      "duration_ms": 18923.886583012063,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "075",
+      "duration_ms": 13143.146666989196,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "076",
+      "duration_ms": 12381.671041017398,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "077",
+      "duration_ms": 14295.820333005395,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "078",
+      "duration_ms": 15675.361750007141,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "079",
+      "duration_ms": 18115.688958961982,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "080",
+      "duration_ms": 26077.470833959524,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "081",
+      "duration_ms": 16219.180750020314,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "082",
+      "duration_ms": 10139.941165980417,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "083",
+      "duration_ms": 16294.481958029792,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "084",
+      "duration_ms": 13946.116750012152,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "085",
+      "duration_ms": 9694.614917039871,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "086",
+      "duration_ms": 9880.542083003093,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "087",
+      "duration_ms": 26513.968875049613,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "088",
+      "duration_ms": 18246.7426249641,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "089",
+      "duration_ms": 30637.00400001835,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "090",
+      "duration_ms": 11771.083416999318,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "091",
+      "duration_ms": 10519.89145798143,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "092",
+      "duration_ms": 11972.076459031086,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "093",
+      "duration_ms": 15799.003167019691,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "094",
+      "duration_ms": 17032.06808300456,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "095",
+      "duration_ms": 15329.799874976743,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "096",
+      "duration_ms": 9832.942458975594,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "097",
+      "duration_ms": 13174.191917001735,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "098",
+      "duration_ms": 18949.434874986764,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "099",
+      "duration_ms": 9123.361666977871,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "100",
+      "duration_ms": 18660.38912499789,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "101",
+      "duration_ms": 24817.948083975352,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "102",
+      "duration_ms": 21966.94449998904,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "103",
+      "duration_ms": 15897.62800000608,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "104",
+      "duration_ms": 17234.364542004187,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "105",
+      "duration_ms": 12376.300874981098,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "106",
+      "duration_ms": 14306.058207992464,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "107",
+      "duration_ms": 11164.657832996454,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "108",
+      "duration_ms": 14017.208124976605,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "109",
+      "duration_ms": 12189.398332964629,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "110",
+      "duration_ms": 14835.563916014507,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "111",
+      "duration_ms": 11792.801291041542,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "112",
+      "duration_ms": 13104.254000005312,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "113",
+      "duration_ms": 16101.805666985456,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "114",
+      "duration_ms": 18939.263415988535,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "115",
+      "duration_ms": 22796.539875038434,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "116",
+      "duration_ms": 35515.75054199202,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "117",
+      "duration_ms": 21125.223500013817,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "118",
+      "duration_ms": 25926.60900001647,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "119",
+      "duration_ms": 42204.79183300631,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "120",
+      "duration_ms": 20416.10612499062,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "121",
+      "duration_ms": 14109.440125001129,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "122",
+      "duration_ms": 35417.51783300424,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "123",
+      "duration_ms": 16693.8427920104,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "124",
+      "duration_ms": 13321.389500051737,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "125",
+      "duration_ms": 22300.487875007093,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "126",
+      "duration_ms": 17675.006999983452,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "127",
+      "duration_ms": 17322.431750013493,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "128",
+      "duration_ms": 23846.922790980898,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "129",
+      "duration_ms": 20521.68524998706,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "130",
+      "duration_ms": 10109.778458951041,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "131",
+      "duration_ms": 23779.31366604753,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "132",
+      "duration_ms": 25797.421625000425,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "133",
+      "duration_ms": 22283.86683401186,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "134",
+      "duration_ms": 30314.201499975752,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "135",
+      "duration_ms": 16275.61875001993,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "136",
+      "duration_ms": 24354.502790956758,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "137",
+      "duration_ms": 13731.737708032597,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "138",
+      "duration_ms": 20957.57445896743,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "139",
+      "duration_ms": 13150.015999970492,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "140",
+      "duration_ms": 14240.030416054651,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "141",
+      "duration_ms": 9401.040332973935,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "142",
+      "duration_ms": 10475.847583962604,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "143",
+      "duration_ms": 21139.592041959986,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "144",
+      "duration_ms": 19247.826165985316,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "145",
+      "duration_ms": 23740.541375009343,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "146",
+      "duration_ms": 15580.63887496246,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "147",
+      "duration_ms": 31331.536791985855,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "148",
+      "duration_ms": 18376.282792014536,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "149",
+      "duration_ms": 11389.564374985639,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "150",
+      "duration_ms": 13861.561917001382,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "151",
+      "duration_ms": 21913.430957996752,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "152",
+      "duration_ms": 21238.1088330294,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "153",
+      "duration_ms": 9393.435292004142,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "154",
+      "duration_ms": 20158.70020800503,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "155",
+      "duration_ms": 20476.666749978904,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "156",
+      "duration_ms": 17417.66387503594,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "157",
+      "duration_ms": 16434.987958986312,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "158",
+      "duration_ms": 10534.240833017975,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "159",
+      "duration_ms": 18505.533207964618,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "160",
+      "duration_ms": 34778.834042022936,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "161",
+      "duration_ms": 11367.032917041797,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "162",
+      "duration_ms": 11843.981500016525,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "163",
+      "duration_ms": 9846.411417005584,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "164",
+      "duration_ms": 31825.220832950436,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "165",
+      "duration_ms": 18864.282041962724,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "166",
+      "duration_ms": 10930.185000004712,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "167",
+      "duration_ms": 19082.23912504036,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "168",
+      "duration_ms": 35885.72620804189,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "169",
+      "duration_ms": 16309.546791017056,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "170",
+      "duration_ms": 14077.370917017106,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "171",
+      "duration_ms": 21680.421166995075,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "172",
+      "duration_ms": 14968.292417004704,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "173",
+      "duration_ms": 12850.0800000038,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "174",
+      "duration_ms": 19075.95654198667,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "175",
+      "duration_ms": 23171.955000027083,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "176",
+      "duration_ms": 17862.53162502544,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "177",
+      "duration_ms": 19049.1640829714,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "178",
+      "duration_ms": 17162.089084042236,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "179",
+      "duration_ms": 37949.496957997326,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "180",
+      "duration_ms": 16931.797542027198,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "181",
+      "duration_ms": 21168.65125001641,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "182",
+      "duration_ms": 37587.09204202751,
+      "passed": false,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "183",
+      "duration_ms": 14506.01304200245,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "184",
+      "duration_ms": 15932.060124992859,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "185",
+      "duration_ms": 13960.569166985806,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "186",
+      "duration_ms": 12609.577000024728,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "187",
+      "duration_ms": 15262.808665982448,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "188",
+      "duration_ms": 17332.127999980003,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "189",
+      "duration_ms": 17989.557458029594,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "190",
+      "duration_ms": 15348.540040955413,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "191",
+      "duration_ms": 20012.409416027367,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "192",
+      "duration_ms": 21259.72387503134,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "193",
+      "duration_ms": 9763.60037503764,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "194",
+      "duration_ms": 16293.399457994383,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "195",
+      "duration_ms": 9500.785624957643,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "196",
+      "duration_ms": 12740.72708300082,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "197",
+      "duration_ms": 9830.524166987743,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "198",
+      "duration_ms": 12886.68166694697,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "199",
+      "duration_ms": 40826.89291698625,
+      "passed": true,
+      "status": "graded"
+    },
+    {
+      "persona": "morgan",
+      "task_id": "200",
+      "duration_ms": 16566.307750006672,
+      "passed": true,
+      "status": "graded"
+    }
+  ],
+  "pilot_adaptations": [
+    "OpenAI agent and judge models recorded in run identity and grade settings",
+    "direct function tool presentation",
+    "single Memanto retrieval interface; see run identity for selected mode and retrieval budget",
+    "Memanto-only native provider hooks; auto_recall=false",
+    "published-rate memory accounting; incomplete costs remain null; packaging disabled"
+  ]
+}

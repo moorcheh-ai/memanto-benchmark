@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_f6f14ccc01cc44bc88533b74b1230d6d",
+      "title": "Pricing rollback retrospective \u2014 relationship context as of April 28, 2023",
+      "body": "## Date scope\nMarch 21\u2013April 28, 2023.\n\n## Context\nDuring the `pricing_page_2023q2_rev` rollback decision, Marcus Vail and I had notable friction. On March 21, he wanted another week of data; I held that the powered window was sufficient and that the observed conversion impact justified rolling back. He agreed to the rollback, but not happily. The experiment was rolled back on March 22 after the treatment showed a 1.8-point conversion decline versus control, with a concurrent signup-form layout change noted as a limitation.\n\nBy April 28, our 1:1 was warm and professional again. Marcus thanked me for the cohort re-definition work on the 75\u2013200 band and said it was a good call. The interaction felt normal and the earlier tension had eased. This indicates a return to an easier working rhythm by that date; it does not establish permanent harmony or a formal reconciliation event.",
+      "folder": "retrospectives",
+      "created_at": "2026-11-26T00:48:45.740842Z",
+      "url": "https://docs.mock/doc_f6f14ccc01cc44bc88533b74b1230d6d"
+    }
+  ]
+}

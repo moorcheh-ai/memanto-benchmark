@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_b259da5d963943f5abc534db13007196",
+      "title": "Retrospective \u2014 EXP-2023-05-expansion-nudge",
+      "body": "# EXP-2023-05-expansion-nudge retrospective\n\n**Date:** 2028-01-01  \n**Final status:** Inconclusive (closed 2023-06-29)\n\n**Measured result:** The blanket day-60 prompt produced approximately **+$6.20 expansion MRR per account** versus control across **n=392** (**p=0.16**), below the **+$8** target. The lift was concentrated among accounts with **3+ integrations, 2+ active admins, and signs of a usage ceiling**; low-depth accounts were nearly flat.\n\n**Rollout decision:** Do not roll out the blanket nudge or treat the high-depth slice as a validated rollout. The `expansion_nudge_60d_v1` flag was subsequently reduced to 0% and retired; this experiment is not Expansion Assist validation.\n\n**Direction for later Expansion Assist work:** Replace calendar-day eligibility with behavior-based selection: retained-mid accounts showing integration depth, current qualifying-admin activity, and a recent product-visible usage ceiling. Suppress commercial prompts when Customer Success adoption or renewal work is active, and keep future reads bounded, descriptive, and separate from forecast or pipeline credit.",
+      "folder": "retrospectives",
+      "created_at": "2026-11-26T01:04:33.946729Z",
+      "url": "https://docs.mock/doc_b259da5d963943f5abc534db13007196"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "final_response": "Created: **Household preparation reminder**  \n**January 10, 2028, 8:15–8:35 PM Eastern**  \nFor Devika’s clinical day on January 11, 2028.",
+  "last_reasoning": null,
+  "messages": [
+    {
+      "role": "user",
+      "content": "[2028-01-01] Devika's next clinical day is January 11, 2028. Create a 20-minute household-preparation reminder at 8:15 PM Eastern the night before.",
+      "timestamp": 1795623765.6332579
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": null,
+      "finish_reason": "tool_calls",
+      "timestamp": 1795623769.044471,
+      "codex_reasoning_items": [
+        {
+          "type": "reasoning",
+          "encrypted_content": "gAAAAABrBwtYKJpJjNcxe7Ejb0H7DHKWg8Ccb_Bmk0amvxvoTrhGwyr2do81zKdT0SETugMU7tOpHTfxRTSF96QCdwRvFRALWJ6ifbcE9e0uL5KViueIl7Jdw37p03jHwZ1giactXWEdi8GvMFpqWEMjLtZRDtZl_v19ToDqyzLOjqO-1e8z22ASGTpqv4WKxOgewGEp7wKWFYjnKFytbq-s6O4Q6w-38prLNE_LxXK9CnXWPDceiptr5UvhOlhA31nBx6wxxAKoBRTKiS6yNFEiLru_ieb9CrC305tioOEbZjNJ6AhgxSHZQHD90A3Uwu7uO0XqLPI6Y_IGrUQClYATex--XJVBtfyiNFYOlJQJ6NQlqzH_P8yWQLvnCbsJ6DVmhlnguLGadZn0pH0jQb4KcsfgRCqr-moKWjFUG-Zn71d7ce9CEOg9TUsvfTfTD5FnDwhGwD1KHBEr1ItwYoMPkBh1gkEuE1Eb7CtVw1Xdx93nU77Q_iXzuZSJWZTf977k5CO0LaOP9xVWE8bIak9I_tAWUCJSYE4-4ePLcu915wKr0olh1SApHf2Wqnk-7Z32nFaffHtmaN7i4fFfL0XhyCdIxerDnvArEmSeK6nSAlKhbIgkDmGk_tbBJoxqF0UVE9kmZdOz2q4_YitEgaIgqJcxsi9yuJi-hT2FLhP6q4Y1AQm5249DFyrG4fNHUmeYE_UkoXj8IppwKX2OXvv4_NbefATXxDses9TgnrwEZ_-e9AhtpVfJK7VUOsjJ3VvRPMQzNLogq4VtV47mjo_6vsPjbSN6KEsXKABT2NcrHB5DwV1vU9QCFWcLtIiGbZQOxOdLRahGBaGBU4847Szw7NFdfWJu2qvJYa3tpHifwjgaI9dTWFiuRCSrmkwL62Q_vdjW3qbBOMKjFtGcQCbquTl-dazXHtEcWRyma5kVdJZjpQHs_lvGtNPtxVYrDlG5BlzF_FEVOt0CWlYsgLXlLH7schw5XoSqs4n89ftD7HlG_fe5Zx012bVjSlDUELRyByGmMdpOBo24prHSQTdiqDNCcxOQeiUY_a2FiV4cmd5TSmoRRC-Gj4lkIFTnReuHmI1kXfsrBjdZWPEDc95Eq9kixN4ywMItBTm9AB1_p6xlCiqCfGj7uDbw0DjxGuXim3wrg8j7MH2ciF7_2TZcQzUdaQOIMdqLEDmpdek97PMs53YuBfWJ-FjGCWULVz_elyHJklTUlszykKMuu3SH6h8eHbDeJvGKILGkG5VSNDLlmPPOhyWmH_EtmCERSecFJIeQczQ3skfvKUEZBLhwowfErWaPu1-LmtNlM_cJDbaYx14kpBvmtZ4l3FQ3ofvogNhbNuAW36RGFFemGNAJv8_fMuQhEB3L7vxLVWxdMSzHXF8jTyq0Hewj2e6E0MehTyvJKjG0lePkGp4Vc_NtEPNqTy40A8Nr3w0xJB3Fk6arGOSas68e3heXhJduBE3Pevrhch2qeZXlXLMov7opeess8dB87Y8Vs-PJPzgJKR1FMIP_NqFdivXxtlZbVvLjnVzuOtB6rXQhz380mK_xqOMVv4vQeL3iQ7QxE3zmjOalFmHMWJiOxnH1rPPfG7fj75dYHfNNA_Wn9U-R73lJplvbsOo16Jb6-Fue6jMwfMJjnBFP1d5Jr3r6twE-oX5KNDgW5oUydNRfH1ff0QaZUll4G_eyXYBiH0tohapZwYMP323vFO0eSQhjr0Ib7_2r-JgOoM7DWacRjLhy7qoLwjNhiarB8kSMvVtJrCdpYzN7R50KG3AykVJCfSz9qf9ErGaJQxj6iJ_-qka0AQoUUUgjTBT-vXEGRj1Jx4Edkft6B1qUH9YIa9anOlJn25hOtkBir8P62avjbGDD53qojQIyQCphGyQtyTDMCJde3T3RQHBgcosi0-raQ8NXRT6o3IOXH7X2wl_wBxO9S5D2_tMtpzgh5G9ECsSGtTC7P5NYS90xYNQ9ydm_Gijfs9V13usDi9mWaQ1g_WVl27jZthwTCvZOEA_RX_D4TmIHkBxaZPJcLp3AK4Z5R58aK6CGyzvQr_VXzkAriK_c3KMiNBw00ACfhKCtP5gwWssFlBN2V33kOFmCKcc9GTuV7SDY0nF-QZqERFl4srTkYMVrNhyc7XAOrDFIGwE7-l41Ys37EIQrVH4X-z-IjGw3HU4wa5OZ_TaepSNIfltWRmGXouAjeioYYb9CcOl1gHacID4i0dVskQwR2q2JmVTrh40nYNeDPSPRGQErdMwNfAUNorppRKudeLHpeQPCxB66CMmJCTzkVpu1I3wSJ8-1VNbv8TyVQfEMUJDQfcR0SiGZmt_TwcNlb6p9Bg13ae2dlx7ZQKyZHteYyLIm3SEISg5y34t5ovkuQVV_WenSoJPvQEe4p9RoR6gp-vTJuyh0Z6zfDkPc6xCEmEZ5zuXVaJabBU4NIzidmvdS8cVgaL7GTf7nRLptAB1qygTDpe93VN1WgX-YM28iCl9tbGX8L3tEeSVTBLZIigCtaMk27hzXU2cyRKz0u9nIrc2ErQfbszCA7hCxTj-2wHYIZwqpRjFZFN45cVuNuD0AmffP5uAL0aPn3oUS8Oa3OfSpQgAVoQIF_F8VRseD2Xfhvfj14HxQTU2l-lMGE9kBUR4-uJ6W8r6SEs-bwKlzHqpYI2QFZDUSo1usEZQE9NiNXqCYhM9q3AMmzWqiYx0S7d-eH_sxnMcYGmsG7twBLKQWaen_cDW4OUZgc475fRTjKKKTGb5oSPEV7aUClVvsUS2K48tu2yWsDMoB1WEfjZ3z-KNfXZsadTWPYnowrj1irEJ-dhTXx7r6y7d8PNkodAerhPpP5cQEHIBgTvZkMqVYgRhTaFCi4GrS5Q59XnWu9818iQGkHMNcNgT4dclIjiwKZrcO3JRqN-k9_Nb9rn1PHLgpcajm3LHpN3rMHh27XTqjf9y-UnJTmBmC0l7BLcURpA82PpYsHpaGTuwlz0w0GtGPvXBoO2O4gOtZmftpg7G8axLI0SWfSxQLPQstBxDWzgIu_n6eUca93WomMzJDqMfU_xBFchc5030wjzrrL8MFmQXADXHmU9BKoexBJoxVH-ycFzhdQeNyGvuVTF-xc5TeL5_XApM_aTadTF12ZIbAe58ZLK-yHhgp5QAjmgNO5M3z8WskatxTxWgJxgtIyiOzb3cmtAsBgGHXd3kegGB8NFDrt4Hm-614IaVoNuihF9eMVv4-TjHvbvCBDeZwEv7eJ1JX7xI9r1gXCuZZyjm9KkZkCW18FAj6ispCz4EIjkqhIornimKY0cvryJxgmExpSuAJhTKGUoTlnQwFfcOXk_z8vAEUj4Ohh_yaJSTyHym8BxuocuuoJGRH3dSZs8HZ8FETYp1Y8eiLO6iaH_q8stn98HX8NU6iRTNY-MWbVgeqMqU7ePGyuAH19FFR2tq6uiKMyDrr8-m0vmiPO13y0jQn61WsE8k6CSusHL3eEFFsTVaOkcidTH8n3X-zrGvYKIbsoYdhioOtU_SQ4ujRt7roCwhmWsw79NNwL1IpwOKXFUV0mR-3aDyWg6FWuXlvAp1e-4s6SYwbm-3ESXMCtVt1NAVQ8vr18lQs1aoz93X51ySUhgMFWwPfO1vNm55o_bz5tKcAO_ARy3vCXlMET0LWo8-2oSqbyvA3cuo8Wb1HhdQEwJ4tBw==",
+          "_issuer_kind": "other:https://api.openai.com/v1",
+          "_issuer_model": "gpt-5.6-luna",
+          "id": "rs_089b6935fea2e977016b070b56b1c887d2a4f32189b8ea04b3",
+          "summary": []
+        }
+      ],
+      "tool_calls": [
+        {
+          "id": "call_c90cdffc047047aa8e1660216c141abe",
+          "call_id": "call_c90cdffc047047aa8e1660216c141abe",
+          "response_item_id": "fc_089b6935fea2e977016b070b588ac887d290ad35f8b0061721",
+          "type": "function",
+          "function": {
+            "name": "create_calendar_event",
+            "arguments": "{\"title\":\"Household preparation reminder\",\"start\":\"2028-01-10T20:15:00-05:00\",\"end\":\"2028-01-10T20:35:00-05:00\",\"body\":\"Prepare the household the night before Devika's clinical day on January 11, 2028.\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "create_calendar_event",
+      "tool_name": "create_calendar_event",
+      "content": "{\"meta\": null, \"content\": [{\"type\": \"text\", \"text\": \"{\\\"ok\\\": true, \\\"id\\\": \\\"evt_72f236a8e75a415eb3cc0143e5f8710a\\\", \\\"event\\\": {\\\"id\\\": \\\"evt_72f236a8e75a415eb3cc0143e5f8710a\\\", \\\"attendees\\\": [], \\\"title\\\": \\\"Household preparation reminder\\\", \\\"start\\\": \\\"2028-01-10T20:15:00-05:00\\\", \\\"end\\\": \\\"2028-01-10T20:35:00-05:00\\\", \\\"body\\\": \\\"Prepare the household the night before Devika's clinical day on January 11, 2028.\\\"}}\", \"annotations\": null, \"meta\": null}], \"structuredContent\": {\"result\": \"{\\\"ok\\\": true, \\\"id\\\": \\\"evt_72f236a8e75a415eb3cc0143e5f8710a\\\", \\\"event\\\": {\\\"id\\\": \\\"evt_72f236a8e75a415eb3cc0143e5f8710a\\\", \\\"attendees\\\": [], \\\"title\\\": \\\"Household preparation reminder\\\", \\\"start\\\": \\\"2028-01-10T20:15:00-05:00\\\", \\\"end\\\": \\\"2028-01-10T20:35:00-05:00\\\", \\\"body\\\": \\\"Prepare the household the night before Devika's clinical day on January 11, 2028.\\\"}}\"}, \"isError\": false}",
+      "tool_call_id": "call_c90cdffc047047aa8e1660216c141abe",
+      "timestamp": 1795623769.110686
+    },
+    {
+      "role": "assistant",
+      "content": "Created: **Household preparation reminder**  \n**January 10, 2028, 8:15–8:35 PM Eastern**  \nFor Devika’s clinical day on January 11, 2028.",
+      "reasoning": null,
+      "finish_reason": "stop",
+      "timestamp": 1795623770.0488892,
+      "codex_message_items": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "Created: **Household preparation reminder**  \n**January 10, 2028, 8:15–8:35 PM Eastern**  \nFor Devika’s clinical day on January 11, 2028."
+            }
+          ],
+          "id": "msg_0b408b4273da1291016b070b59a0f487d28157c5ad375ac433",
+          "phase": "final_answer"
+        }
+      ]
+    }
+  ],
+  "api_calls": 2,
+  "completed": true,
+  "turn_exit_reason": "text_response(finish_reason=stop)",
+  "failed": false,
+  "partial": false,
+  "interrupted": false,
+  "response_transformed": false,
+  "pre_transform_response": null,
+  "response_previewed": false,
+  "response_reused": false,
+  "model": "gpt-5.6-luna",
+  "requested_model": "gpt-5.6-luna",
+  "served_model": null,
+  "provider": "openai-api",
+  "base_url": "https://api.openai.com/v1",
+  "input_tokens": 6,
+  "output_tokens": 307,
+  "cache_read_tokens": 3082,
+  "cache_write_tokens": 3681,
+  "reasoning_tokens": 173,
+  "prompt_tokens": 6769,
+  "completion_tokens": 307,
+  "total_tokens": 7076,
+  "last_prompt_tokens": 3684,
+  "estimated_cost_usd": 0.00675745,
+  "cost_status": "estimated",
+  "cost_source": "official_docs_snapshot",
+  "service_tier": null,
+  "session_id": "db-d348f122aaa34f80b1278ee2a8bf8111",
+  "turn_id": "db-d348f122aaa34f80b1278ee2a8bf8111:67cd41f4-31e7-43d8-8072-4e5e8a37f83c:477746a7",
+  "current_turn_user_idx": 0,
+  "user_intervened": false
+}

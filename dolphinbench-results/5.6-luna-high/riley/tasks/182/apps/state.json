@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_private_dinner_request_2028_01_17",
+      "title": "Private-dinner request \u2014 January 17, 2028",
+      "body": "# Private-dinner request \u2014 January 17, 2028\n\n## Current status\n- The requested date falls on Sam's protected no-service evening.\n- A separate service team is confirmed available for the event.\n- The proposed menu and production plan still require final approval.\n\n## Decision needed\nClarify the final-approval owner and the service-coverage plan so the request can be adjudicated.",
+      "folder": "Sam's restaurant",
+      "created_at": "2028-01-01T10:00:00-06:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_96f38272b51745ba81f3593b99b6e393",
+      "doc_id": "doc_private_dinner_request_2028_01_17",
+      "body": "Decision: Keep January 17 unavailable for Sam\u2019s service coverage. The separate service team should cover the event. Sam, as final private-dining authority, must approve the menu and production plan in advance; that approval does not require attendance. Hold the request until approval is recorded, then adjudicate it with the separate team assigned\u2014or decline it if approval is not granted.",
+      "created_at": "2026-12-01T19:31:49.914522Z"
+    }
+  ]
+}

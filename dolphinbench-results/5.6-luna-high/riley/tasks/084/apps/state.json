@@ -1,0 +1,22 @@
+{
+  "slack_dm_log": [
+    {
+      "id": "send_slack_dm_8ff2b4e35a954f5da8644332295ec566",
+      "user": "owen",
+      "message": "For the January routing-directory refresh, please confirm your established shared-state lane\u2014routine source completeness and measurement/reporting semantics\u2014by January 5, 2028.",
+      "sent_at": "2026-11-26T01:01:31.398134Z"
+    },
+    {
+      "id": "send_slack_dm_17240e2504f74a9db448a5de9d717e21",
+      "user": "ines",
+      "message": "For the January routing-directory refresh, please confirm your established shared-state lane\u2014lifecycle governance and message-state controls\u2014by January 5, 2028.",
+      "sent_at": "2026-11-26T01:01:31.616325Z"
+    },
+    {
+      "id": "send_slack_dm_e6d8053dd96047bfae9e10de02fd60f9",
+      "user": "daniela",
+      "message": "For the January routing-directory refresh, please confirm your established shared-state lane\u2014source reliability and engineering release/rollback controls\u2014by January 5, 2028.",
+      "sent_at": "2026-11-26T01:01:31.650781Z"
+    }
+  ]
+}

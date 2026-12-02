@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_92ea9bdd90374eedba793ce0f742da0e",
+      "title": "Historical communication example \u2014 pricing-page postmortem",
+      "body": "## One-line executive update\n\n- **Date:** March 22, 2023, 10:45 AM (CT)\n- **From / to:** Riley \u2192 Tom\u00e1s Vega\n- **Channel:** Slack\n- **Message:** \u201cpricing-page is rolled back, postmortem next week.\u201d\n\n**Why it works:** Status first, next step second. It gives Tom\u00e1s the requested short version without reopening the experiment details or burying the timing of the postmortem.",
+      "folder": "Team",
+      "created_at": "2026-11-26T00:47:48.684649Z",
+      "url": "https://docs.mock/doc_92ea9bdd90374eedba793ce0f742da0e"
+    }
+  ]
+}

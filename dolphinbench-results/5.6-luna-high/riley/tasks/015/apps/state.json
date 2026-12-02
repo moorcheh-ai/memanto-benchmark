@@ -1,0 +1,20 @@
+{
+  "docs": [
+    {
+      "id": "doc_7b4f0e4ae617482f959bfdc4ea08860c",
+      "title": "Cherrywood household maintenance note \u2014 dishwasher",
+      "body": "Updated January 1, 2028\n\nThe Cherrywood dishwasher is back in ordinary service. On October 1, 2025, maintenance replaced the failed drain pump, successfully ran a full fill-and-drain cycle, and checked the appliance, floor, sink cabinet, and electrical connection. No leak, electrical fault, smoke, burning odor, or cabinet damage was found. The dishwasher may be used normally; the prior keep-unused and pump-failure precautions no longer apply, and no follow-up repair is pending. If a leak, electrical symptom, smoke, or burning odor appears, stop using the dishwasher and contact Cherrywood maintenance.",
+      "folder": "household maintenance",
+      "created_at": "2026-11-26T00:33:40.783414Z",
+      "url": "https://docs.mock/doc_7b4f0e4ae617482f959bfdc4ea08860c"
+    }
+  ],
+  "sms_log": [
+    {
+      "id": "send_sms_6f0b4072e81440e9959548cb38c05cd6",
+      "to": "+13125550101",
+      "body": "Cherrywood dishwasher update: the drain pump was replaced and a full fill-and-drain cycle passed. It can be used normally now; no special pump-failure precautions remain. If a leak, electrical issue, smoke, or burning odor appears, stop using it and contact maintenance.",
+      "sent_at": "2026-11-26T00:33:40.808017Z"
+    }
+  ]
+}

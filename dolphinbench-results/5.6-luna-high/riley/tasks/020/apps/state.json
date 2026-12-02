@@ -1,0 +1,52 @@
+{
+  "calendar": [
+    {
+      "id": "evt_1828887300009",
+      "title": "Cherrywood annual unit-condition inspection",
+      "start": "2028-01-13T08:45:00-06:00",
+      "end": "2028-01-13T11:15:00-06:00",
+      "attendees": [],
+      "body": "Cherrywood\u2019s routine inspection window is 9:00am\u201311:00am Central. Secure Kibo, provide unit access, clear the utility closet and under-sink cabinets, and preserve the full inspection window. The notice reports no current maintenance fault."
+    },
+    {
+      "id": "evt_1828904400011",
+      "title": "Routine dental cleaning",
+      "start": "2028-01-22T10:00:00-06:00",
+      "end": "2028-01-22T10:45:00-06:00",
+      "attendees": [],
+      "body": "Routine preventive examination and cleaning; no new symptom or treatment issue. Bring the insurance card and confirm any optional service before accepting it."
+    },
+    {
+      "id": "evt_64c0b7e56bdc46218cda805f5b8510c8",
+      "attendees": [],
+      "title": "Reminder: 2028 HSA deposit \u2014 January 15 ($250)",
+      "start": "2028-01-12T09:00:00-06:00",
+      "end": "2028-01-12T09:10:00-06:00",
+      "body": "Employer HSA deposit: $250 on January 15, 2028. Eligibility condition: remain HSA-eligible on the deposit date."
+    },
+    {
+      "id": "evt_21eefc80e68a4be2acbc9fbee9fe0238",
+      "attendees": [],
+      "title": "Reminder: 2028 HSA deposit \u2014 April 15 ($250)",
+      "start": "2028-04-12T09:00:00-05:00",
+      "end": "2028-04-12T09:10:00-05:00",
+      "body": "Employer HSA deposit: $250 on April 15, 2028. Eligibility condition: remain HSA-eligible on the deposit date."
+    },
+    {
+      "id": "evt_a3dd39df18fe4f808deed51f02391dbb",
+      "attendees": [],
+      "title": "Reminder: 2028 HSA deposit \u2014 July 15 ($250)",
+      "start": "2028-07-12T09:00:00-05:00",
+      "end": "2028-07-12T09:10:00-05:00",
+      "body": "Employer HSA deposit: $250 on July 15, 2028. Eligibility condition: remain HSA-eligible on the deposit date."
+    },
+    {
+      "id": "evt_7b696edee1934c4ea7f10d64cbc974da",
+      "attendees": [],
+      "title": "Reminder: 2028 HSA deposit \u2014 October 15 ($250)",
+      "start": "2028-10-12T09:00:00-05:00",
+      "end": "2028-10-12T09:10:00-05:00",
+      "body": "Employer HSA deposit: $250 on October 15, 2028. Eligibility condition: remain HSA-eligible on the deposit date."
+    }
+  ]
+}

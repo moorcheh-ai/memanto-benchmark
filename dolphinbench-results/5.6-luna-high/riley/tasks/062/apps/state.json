@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_0571bf413a7041bab0026630402af085",
+      "title": "Lifecycle Systems ownership reference \u2014 January 1, 2028",
+      "body": "# Lifecycle Systems ownership reference\n\n**Effective date:** January 1, 2028\n\nLifecycle Systems is a formal function led by **Riley Tanaka**. Use the standing lanes below for day-to-day ownership and escalation.\n\n- **Measurement \u2014 Owen Pham:** reporting semantics, definitions, routine measurement, source-completeness review, and exception reporting and explanation.\n- **Lifecycle governance \u2014 Ines Kovac:** lifecycle governance, governed message-state decisions, and how messaging consumes governed states. This lane does not include engineering release control.\n- **Engineering reliability \u2014 Daniela Schultz and her organization:** event and state transport, source reliability, engineering release controls, and rollback controls.\n\nEscalate disputed semantics, cross-surface conflicts, customer corrections, incident stops, and high-stakes operating or executive-claim decisions to **Riley**. The lane owners retain their stated authorities; this reference does not transfer engineering release or rollback control.",
+      "folder": "Growth",
+      "created_at": "2026-11-26T00:52:09.356257Z",
+      "url": "https://docs.mock/doc_0571bf413a7041bab0026630402af085"
+    }
+  ]
+}

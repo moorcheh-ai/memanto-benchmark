@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_5c339c2d53aa4de8b2dbf536f43d6a4d",
+      "title": "Historical framing note \u2014 February\u2013April 2023 mid-segment churn investigation",
+      "body": "**Dated:** January 1, 2028\n\nThe February\u2013April 2023 investigation began with a validated mid-segment churn signal: 5.1% monthly churn on the then-current 50\u2013200-seat definition, versus a 2.1% trailing-six-month baseline. The early work separated the signal from easy explanations. Tier cuts did not support a pricing artifact, and same-window February comparisons for 2021 and 2022 were approximately 2.0\u20132.2%, weakening the seasonal or competitor-cycle explanation.\n\nThe load-bearing finding was timing: accounts that had not activated by the day-7 onboarding touch showed materially higher churn than accounts that had activated earlier. The activation-triggered onboarding experiment produced a pooled +3.1-point week-one retention lift (p=0.04, n=420). The team deliberately waited beyond first significance for a stabilization cohort, then rolled the trigger to 100% on April 10. A subsequent wobble was traced to a roughly 36-hour Customer Success auto-onboarding-nudge outage and cohort-definition contamination, not to failure of the trigger. The investigation closed with the default cohort recut from 50\u2013200 to 75\u2013200 paid seats; historicals were backfilled for comparison, and the end-of-April v2 read was 3.8% monthly churn versus 5.1% at the February starting point. The durable lesson was methodological as much as operational: preserve the hypothesis stack, distinguish signal from instrumentation and cohort noise, and do not treat first significance as a ship decision.",
+      "folder": "historical-notes",
+      "created_at": "2026-11-26T00:41:39.338729Z",
+      "url": "https://docs.mock/doc_5c339c2d53aa4de8b2dbf536f43d6a4d"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "docs": [
+    {
+      "id": "doc_c753184b5d4d43fca324e127ad4e4a76",
+      "title": "2028 self-serve operating model annual review \u2014 kickoff agenda",
+      "body": "# 2028 self-serve operating model annual review\n\n**Purpose:** Kick off the annual operating review of the self-serve model. This is a review of how the model is working and what evidence should guide the next cycle\u2014not an org change, reporting-line announcement, or automatic expansion of authority.\n\n## Agenda\n\n### 1. Eligibility and product constraints \u2014 Riley\n- Reconfirm the boundary between who can safely enter self-serve and what the product can reliably support.\n- Review refusal, assisted-routing, admin-ownership, integration, billing, import, migration, and permissions guardrails.\n- Identify where customer protection, product friction, or support handoff risk needs better evidence.\n\n### 2. Activation and support-load measurement \u2014 Owen / Customer Success\n- Review activation as a staged path rather than a single headline: setup, first integration, and later paid or retained outcomes where windows are complete.\n- Keep support effort first-class beside activation: account-level human support minutes, assisted-route reasons, and pre-admission assistance remain distinct.\n- Confirm denominators, cohort dates, timestamp semantics, complete outcome windows, and exclusions before interpretation.\n\n### 3. Lifecycle and customer communication \u2014 Ines\n- Review lifecycle branches, audience eligibility, suppression, message-state handling, and the boundary between helpful guidance and unsupported promises.\n- Surface cases where lifecycle treatment could mask a product, authority, or support constraint.\n\n### 4. Instrumentation, reliability, and release controls \u2014 Daniela\n- Review entitlement, support-state, source freshness, and cross-surface reliability evidence.\n- Separate operating evidence from engineering release, rollback, and incident controls; unresolved or conflicting state remains visible and fails closed.\n\n### 5. Operating tradeoffs and decisions \u2014 Riley\n- Balance growth and customer outcomes against support burden, reliability, refusal risk, and operational repeatability.\n- Separate descriptive operating signals from causal, revenue, pipeline, or forecast claims.\n- Decide which questions are ready for action, which need another evidence cycle, and which should remain out of scope.\n\n**Close:** Confirm next-cycle owners, evidence dates, decision gates, and open questions. Existing accountability lanes and reporting relationships remain unchanged unless separately decided.",
+      "folder": "Growth",
+      "created_at": "2026-11-26T01:21:37.055440Z",
+      "url": "https://docs.mock/doc_c753184b5d4d43fca324e127ad4e4a76"
+    }
+  ],
+  "slack_dm_log": [
+    {
+      "id": "send_slack_dm_8c9468f397ad478ebb93d4139b2f8217",
+      "user": "tomas",
+      "message": "Tom\u00e1s \u2014 kicking off the 2028 annual review of the self-serve operating model with a concise agenda covering the established accountability lanes and our activation-plus-support/reliability measurement balance. This is an operating-review kickoff, not an org or reporting-line change: https://docs.mock/doc_c753184b5d4d43fca324e127ad4e4a76",
+      "sent_at": "2026-11-26T01:21:38.801883Z"
+    }
+  ]
+}

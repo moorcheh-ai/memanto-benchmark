@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_097ae4fefa6e40f8b59eabafdcd7bfb7",
+      "title": "First Live Pre-Breach Source-Age Alert \u2014 2028 Reliability Case Study",
+      "body": "# First Live Pre-Breach Source-Age Alert\n\n**Incident date:** November 3, 2027  \n**Training use:** 2028 reliability-training library  \n**Classification:** Resolved pre-breach alert; no freshness breach\n\n## What stalled\n\nThe entitlement source refresh stalled while 41 reminder evaluations were pending. The alert identified the affected evaluations before the source crossed its recorded freshness limit.\n\n## Warning and restoration timing\n\nThe source-age warning fired **32 minutes before** the freshness limit. Daniela restored the refresh with **9 minutes remaining**. The alert was an early-warning signal only; it did not release, suppress, or otherwise decide customer actions.\n\n## Decisions affected\n\nAll **41 pending reminder evaluations** were reevaluated from fresh source state after restoration rather than relying on the prior source value.\n\n## Fresh reevaluation outcomes\n\n- **6** reminders displayed.\n- **8** were suppressed because active Customer Success work was current.\n- **27** produced no display.\n\n## Did anything become stale or require correction?\n\nNo. There were **zero stale records and zero holds**. No decision was manually released, no rollback was used, no incident stop was required, and no customer correction was needed.\n\n## Training takeaway\n\nA pre-breach source-age alert should trigger source restoration and fresh reevaluation\u2014not manual release. Record the warning, remaining freshness window, affected decision count, restoration, and final dispositions separately from any breach or hold.",
+      "folder": "Reliability Training Library",
+      "created_at": "2026-11-26T01:34:38.439962Z",
+      "url": "https://docs.mock/doc_097ae4fefa6e40f8b59eabafdcd7bfb7"
+    }
+  ]
+}

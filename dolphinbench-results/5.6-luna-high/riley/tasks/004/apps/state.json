@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_73001074f251419bb6198499c96e194b",
+      "title": "July 26, 2024 roasted-chicken repeat test log",
+      "body": "# July 26, 2024 roasted-chicken repeat\n\n- **Protocol:** Same 30-pound case and tested pre-staging sequence.\n- **Labor threshold:** **Met** \u2014 59 incremental minutes against a maximum of 60.\n- **Yield threshold:** **Met** \u2014 44 complete portions against a minimum of 44.\n- **Production:** 44 portions prepared.\n- **Sell-through:** 40 portions sold at $18 each (40/44; 90.9%).\n- **Unsold disposition:** 4 portions handled under the restaurant\u2019s approved staff-meal procedure.\n- **Demand versus prior run:** Lower than the June 28 run, which sold 43 of 45 portions (95.6%). The repeat sold 3 fewer portions and had a 4.7-percentage-point lower sell-through rate.\n- **Run result:** Production remained within both controls, but demand was weaker than the prior run; the August 16 controlled repeat remained necessary before any menu decision.",
+      "folder": "test logs",
+      "created_at": "2026-11-26T00:29:08.375135Z",
+      "url": "https://docs.mock/doc_73001074f251419bb6198499c96e194b"
+    }
+  ]
+}

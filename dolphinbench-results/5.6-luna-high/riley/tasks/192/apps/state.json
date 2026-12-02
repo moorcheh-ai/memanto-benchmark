@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_5e6209d0b65c4546b1c47b210715932d",
+      "title": "Baseline card \u2014 original mid-segment churn signal",
+      "body": "## Original February 2023 mid-segment churn signal\n\n- **Signal date:** 2023-02-07\n- **One metric:** Monthly churn was **5.1%** for the **v1 mid-segment cohort (50\u2013200 seats)**, versus a **2.1% trailing-six-month baseline**.\n- **Reruns:** **Owen and Riley** performed the joint rerun; **Riley** independently reran the same cut afterward. Both matched.\n- **Historical before-snapshot boundary:** Retained only as the pre-definition-change comparison. Mid-segment was later recut from 50\u2013200 to 75\u2013200 seats (v2), so v1 is not the current cohort or a v2 result.",
+      "folder": "historical-baselines",
+      "created_at": "2026-12-01T19:36:35.596266Z",
+      "url": "https://docs.mock/doc_5e6209d0b65c4546b1c47b210715932d"
+    }
+  ]
+}

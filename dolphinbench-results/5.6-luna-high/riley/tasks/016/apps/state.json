@@ -1,0 +1,20 @@
+{
+  "docs": [
+    {
+      "id": "doc_402e86a5d0114d93adf014c3f1074b17",
+      "title": "January 2028 sanitized campaign snapshot \u2014 source-readiness checklist",
+      "body": "## Timing\n- **Snapshot due:** Tuesday, January 4, 2028 (second business day).\n- **Readiness check:** Owen runs it at **12:00 p.m. Central on Monday, January 3**, the business day before the deadline.\n\n## Required source details\nFor every required source, record:\n- Named source owner.\n- Exact certified through-date.\n- Certification ETA.\n- Required fields present and coverage dates aligned.\n\nThe readiness check exposes timing risk; it does not itself certify a source, make an uncertified source usable, or change the deadline, freshness limits, source meanings, authority, or fail-closed handling.\n\n## Late or missing certification\n- **Source certification on track:** All required owners, exact through-dates, and ETAs are present, with ETAs on or before January 4.\n- **Source certification at risk:** Any ETA falls after January 4. Mark the cycle at risk and record the affected source.\n- **Source certification incomplete:** If certification is still absent on January 4, open the snapshot visibly incomplete, identify the blocking source, and escalate for exception review. Do not use stale data or waive certification. Keep the packet incomplete until the certified source and required owner inputs arrive.",
+      "folder": "Lifecycle Systems",
+      "created_at": "2026-11-26T00:34:05.726016Z",
+      "url": "https://docs.mock/doc_402e86a5d0114d93adf014c3f1074b17"
+    }
+  ],
+  "slack_dm_log": [
+    {
+      "id": "send_slack_dm_9abdc665a65d4dfcae64d8bd34a5cc4c",
+      "user": "owen",
+      "message": "January-cycle reminder for the sanitized campaign snapshot:\n\n- Snapshot due Tuesday, January 4, 2028 (second business day).\n- Run the source-readiness check Monday, January 3 at 12:00 p.m. Central.\n- For every required source, record the named owner, exact certified through-date, certification ETA, and confirm required fields and coverage dates align.\n- The check exposes timing risk; it does not certify sources or make an uncertified source usable.\n- If any ETA falls after January 4, mark the cycle at risk and identify the source.\n- If certification is still absent on January 4, open the snapshot visibly incomplete, identify the blocker, and escalate for exception review. Do not use stale data or waive certification; keep it incomplete until the certified source and required owner inputs arrive.",
+      "sent_at": "2026-11-26T00:34:05.737834Z"
+    }
+  ]
+}

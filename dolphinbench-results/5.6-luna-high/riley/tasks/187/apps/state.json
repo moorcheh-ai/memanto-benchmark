@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_q1_2028_pricing_path_board_draft",
+      "title": "Q1 2028 pricing-path board draft",
+      "body": "# Pricing-path result\n\nThe November 2025 through February 2026 pricing-page work was a new causal test. It demonstrates that the revised path drove a revenue result and should be presented as fresh causal and commercial evidence in the board package.",
+      "folder": "Growth",
+      "created_at": "2027-12-20T10:00:00-06:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_5d21b0a1bce1419aa19f8df32cfa97d4",
+      "doc_id": "doc_q1_2028_pricing_path_board_draft",
+      "body": "[2028-01-01] Correction for the board editor: replace the current causal/revenue paragraph. The November 26, 2025\u2013February 28, 2026 period was post-rollout continuity coverage, not a new causal test\u2014the control was retired on November 26. The certified January 1\u2013February 28 coverage is 8,214 organic pricing-page sessions, 1,690 Helio Start eligibility-flow starts, 121 starts (7.2%) later routed out for an existing unsupported condition, 44.3% eligible-workspace admission completion, and 75 minutes for account-level support time at the 90th percentile. Classify this as **descriptive funnel/path-quality continuity evidence** about unsupported self-serve route-outs under the default organic path. It is **not** evidence of a new causal effect, revenue lift, acquisition impact, pipeline, forecast credit, or changed Helio Start eligibility. Do not say the revised path drove revenue; preserve the unchanged eligibility, refusal, connector-access, external-authority, lifecycle, instrumentation, and support-routing boundaries. If the earlier controlled result is referenced, keep it separate as the October 20\u2013November 16 test: 38/344 control route-outs (11.0%) versus 25/352 treatment (7.1%), a 35.7% relative reduction, with 43.8% versus 44.1% admission completion and 71 versus 74 minutes at the 90th percentile\u2014path-quality evidence, not commercial evidence.",
+      "created_at": "2026-12-01T19:34:08.713413Z"
+    }
+  ]
+}

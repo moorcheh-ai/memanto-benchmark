@@ -1,0 +1,10 @@
+{
+  "slack_log": [
+    {
+      "id": "send_slack_message_8c061a6d15fb4804a9a3c4fca38b7a96",
+      "channel": "#growth-investigations",
+      "message": "[2028-01-01] Historical validation: mid-segment monthly churn was validated at 5.1% versus a 2.1% trailing-six-month baseline. The result held after a second pass and independent recheck.",
+      "sent_at": "2026-11-26T00:46:38.998946Z"
+    }
+  ]
+}

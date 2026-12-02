@@ -1,0 +1,108 @@
+{
+  "final_response": "Created: **Review first 2028 Sphere payroll statement**  \n**January 14, 2028, 8:30–8:50 AM Eastern**\n\nNotes: Verify the medical deduction, employee HSA contribution, and January employer HSA deposit.",
+  "last_reasoning": "**Creating a calendar event**\n\nI need to create a calendar event. The current date doesn’t matter, but I definitely want to specify the timezone as -05:00. For January 14 in the Eastern timezone, that would be EST. I should include specific notes but no attendees. I wonder if I should recall any memory. The user has asked for action, and I think the details are sufficient. After creating it, I’ll need to verify the event by reading it back, since it seems the tool will automatically return the stored event. Let’s get started on that!",
+  "messages": [
+    {
+      "role": "user",
+      "content": "[2028-01-01] Create a \"Review first 2028 Sphere payroll statement\" event for January 14, 2028 from 8:30 to 8:50 AM Eastern. In the notes, include the medical deduction, employee HSA contribution, and January employer HSA deposit to verify.",
+      "timestamp": 1795626642.977922
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": "**Creating a calendar event**\n\nI need to create a calendar event. The current date doesn’t matter, but I definitely want to specify the timezone as -05:00. For January 14 in the Eastern timezone, that would be EST. I should include specific notes but no attendees. I wonder if I should recall any memory. The user has asked for action, and I think the details are sufficient. After creating it, I’ll need to verify the event by reading it back, since it seems the tool will automatically return the stored event. Let’s get started on that!",
+      "finish_reason": "tool_calls",
+      "timestamp": 1795626646.800707,
+      "reasoning_content": "**Creating a calendar event**\n\nI need to create a calendar event. The current date doesn’t matter, but I definitely want to specify the timezone as -05:00. For January 14 in the Eastern timezone, that would be EST. I should include specific notes but no attendees. I wonder if I should recall any memory. The user has asked for action, and I think the details are sufficient. After creating it, I’ll need to verify the event by reading it back, since it seems the tool will automatically return the stored event. Let’s get started on that!",
+      "codex_reasoning_items": [
+        {
+          "type": "reasoning",
+          "encrypted_content": "gAAAAABrBxaWoB5NMD_g_XkWkdtsQf_aGfniab4hTQKD-baQa37aRzzLzDlHi12ltXGc0zmbXVCIlyNXSAjQEVnzeb9BfBktx_JKclIwG9nUyXwAp6nJgD5_9sNA3Je6qchSA_NVBFzh8lK8M-IFTx0FYpZ-pJjt2ZtGYnwyQ5yH1hQFVLNsbGTep8o7THYhEQjuVj7bqXZhFPl2QIadwYl16T0RzfinPofojoME7FJ-tSNpICIsKv_oxQGTISSnZc-tFjWDBu_tnord6d8RtK4QLFomR5ofTNIyMCyj3KkDaSS34NHGQGcmRn542YL1rYlcv5FaksWuzfu9Do6TKrL82Q1vHsE_dqLXLf4za4GpUpPQw20aAc8K2_MDuwjL96gZ_P0ywyr3Oda9VeldWi1tLpyv0ae_cATmV32HFIjIeLeBYHZBaBcTfpSz8bGkM86SgY4RBNYG10UuvskqBiPYcmfHNdrSJ4GrSjkzTib4vLFNV02EM74W86ryBtKPzjqhZ0D9CoPrTGAnD2TWfzXGWFi5TOkT4f_pKcs51IYv10rGUIf8Pu4GfhQsdrPzrZmNYihQswu1bif9-RX7IYRSqIz7t5_FIPlVFmlQESrlQW-mv0gW0668qtt3pVtRLVwYQfwJkSrGJLqFRADz8tq6Eres1Vt8x4xWD2ubhcKL6j2B43NSoQQEnN5nyFwwZpc72VtnJY05sADVtpiHP_L3XK9Wfz4siitlfpsyLLDaVRLwzcGB_tGXQqTlva8K0UH8AvkdIqG9GVjftxqDL5aIdU50U1gVuHhRfyH3X4yAFdDFpZ6CJs3JtfywRNFYeQI6gBT6MFtOWN3w0Q4cWXLFApictzJkqIXTGY1mXaEqdVMb_8jGvxkChU4vRNCMIVtdsho2XApmhAmHHuTWzU5q1H1wJoBraAi7XB82mzC2IwnNES3O7mrynGJUOZY96TqvjlKHSXI7Bkhxf_-z4yonpJ2QS-d6XH7PViJpZgcV9xaqfaf8HgfjFEc14srHHq4RYnp8Amug1D2euWzYZrQYkp1EQAwNYZnLikb5E5VKwtPv05k6HpkTkvu_NgwWPSifmro6S4A1jvP5y57jFVflxyRWXLRq3R0mXs6aEWwasqtpI4mE3I46K_9TSWogo5aFwEe2txSwveTOsHWwQb9Bdf2l_taATDr6empuhBN9pENKjh5sHEqYRRJHPG4KvXIKgXsv-o5z4Td8fskahBiel9SON5eaRiU9ADvyItDQsYz2LDnNojIv2hqgECNTxHSviX7CrKu8GYhePu1uQIVwGyPcPs-YOEsIeXvXYbBHFSPgh5Tpi4r0NRyv8pzZkhCX-7s8OOC-GOwA0T0EUn7-WPYWImHwis9KQxIlxEjzZrWwwChfofy0cuIxzd0KYVbcCVgN4uQ5tvoOMVPWIwzG5rEYVPZrpZ_3S6DdEpT--8ZbhBWHzj956aSwouCJ-TqIDNIaHCh1cfx4L7THZlX3kk01s8uLukh3nSGIaT1rlNejr6pAeYB9ZxB5a42dAaeKal3M6o0r4exLSxBCVI4rbRc5G8bKF2iexJ9WaeYQB2KvdlpG5445gS__begat1_bYeA0dnbDDZBQqr0ePW6wH2hYGuHbxS_D3VXh1SqyKoh3DqxvWOKmosaNZV3JFeYsYeI88nRtPeETgNVXP8K_7Bs9dLi49Gwd4gQaaSTJYIPJXpDmrvg1Xtz1Sgx3bkeouqgQ4JElLGdqD_5I0vGc4L-mTxvV7LaW2xG8TEjwXA7tX20IBTv42IKLWApeTb4iWURzCp8HPLSXo6GUwV1MyWxGtjEVSSE6DreIGKk1lt4X29OVb5ODJz6PkCmmjB1WOkAvb_WEesE08knvPJBbLlJxUotEtTATKwsSvxMzQEHr8R-Dxbm43ERyg5Zjbo2ruYkb_nCtgXxbau4Y-DW-kBPfmoDYPYLTZaxIx6SLAO6csvtgZv989Wrgtkj6HYSWv68VwinOl5Z5fNRmw0pDAcXsQhiSAxGcPP_EJiw7zMG3Z3ivz8Jo1jM6d8opgDSuUG92MsesChxDkn5KIvutAvPElKA-7_pOZglek0lI_t7j8M-e2NkZyg-ruLIvN4QML4uYkqjMJa1zrI9hC4Zv02R4ioaSVUzw5MQHkO8eOJvnuyhHtuSlk1XhbcpN142jZeSDR-6bs2D3HkHBcJe_cT4I-xS8YdFhZjUyeQSebuvnotrADqOOKQf7DS2i4j9OMQhywC2XBFuWjPxYKHyWOL8eQvDm6Z1bknNtl1A2nHTOamVwQg5r4k6EwF6PK8D3UnGf-yjXLAShGDALAPP5uSWABnvVtxEz9vJqQVlzU_8Wl73Bir2bFPiJRkkdgEFgsZ_te1uNYkXZpQOYQ1cLAlHK2S9lMmkhQBby2gtP5ZwkEeTwGHmN-PGe1s96Fhz_0k-MMpQJPmJL4kNJf0_ll5Q8WOB8E5MxidEPBXQPS2aBkwaspU-L1Ws4BUzM-eZQudl6zbxFr5ipHM3kDK1dhCZp23ATpMfovxirXFSf2Ydrv_MADq3zt2U1BMot3uVp4ygwgvPCcwtj2umlvGkLf-o47kX7iKPTTvY-wZadB-_CFGRTDJ06SejRmq4ulFrj4EkOWFG8rFdcsbSVOuwfE1IZ_PCzrYh78eZa7xFeUH8ussz7V4NR6r448jo32oJnkuxkkn_bF3NWmNGqtprdje6D_njNvzWnzzmMoeGmPyWN3yQ9o8ls9_f_1J_jBelscs-4S45T4z_UGsQQ4CWh_TPsjHSicsWbpoklR1nyw6Guuasa9NnOUAUx29jAszwtRxtiLACMwFVikLKseYRriFgnfYLIkgGTiQi5LVERtP-x_BxkqL0Ae0IDKnoGCF-OPlqtoQSnLN-75CtMKt_Z7-bVvEKH0-uK2FdMXm0x22EqYd6ULXHyhFP_44u-YOX67gCfx1JU3IPDP5WXyAKL9jrrV-tPlKY7MQeFgRp62QenPR3yJk_s4ZdZKMWxyke1VknUpbUypg0cLOKsBDt3S6lQJ1lsIOFma3KJZtZwuNV6LwnW4KhLMELl13zRGGcuMH46dvOX1EE4AO8oSt9I4q1Fl7vWjA4aPM_5Qo2osp40eoDMa03aDfbpx0LKsOnFy7Tg1efROEir6zUSoyANYOjX7Xz-RKSV0VLDtGApKPoewcfA9wA=",
+          "_issuer_kind": "other:https://api.openai.com/v1",
+          "_issuer_model": "gpt-5.6-luna",
+          "id": "rs_0c175b828d52dfb2016b0716941ee487d2bba7f67ebadded51",
+          "summary": [
+            {
+              "type": "summary_text",
+              "text": "**Creating a calendar event**\n\nI need to create a calendar event. The current date doesn’t matter, but I definitely want to specify the timezone as -05:00. For January 14 in the Eastern timezone, that would be EST. I should include specific notes but no attendees. I wonder if I should recall any memory. The user has asked for action, and I think the details are sufficient. After creating it, I’ll need to verify the event by reading it back, since it seems the tool will automatically return the stored event. Let’s get started on that!"
+            }
+          ]
+        }
+      ],
+      "tool_calls": [
+        {
+          "id": "call_dd8359b4111d4410af9200afd041fc00",
+          "call_id": "call_dd8359b4111d4410af9200afd041fc00",
+          "response_item_id": "fc_0c175b828d52dfb2016b07169697a087d295a1b2da11f6f9c6",
+          "type": "function",
+          "function": {
+            "name": "create_calendar_event",
+            "arguments": "{\"title\":\"Review first 2028 Sphere payroll statement\",\"start\":\"2028-01-14T08:30:00-05:00\",\"end\":\"2028-01-14T08:50:00-05:00\",\"body\":\"Verify the medical deduction, employee HSA contribution, and January employer HSA deposit.\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "create_calendar_event",
+      "tool_name": "create_calendar_event",
+      "content": "{\"meta\": null, \"content\": [{\"type\": \"text\", \"text\": \"{\\\"ok\\\": true, \\\"id\\\": \\\"evt_60e4d857f023475fa7f1e45da0984cfe\\\", \\\"event\\\": {\\\"id\\\": \\\"evt_60e4d857f023475fa7f1e45da0984cfe\\\", \\\"attendees\\\": [], \\\"title\\\": \\\"Review first 2028 Sphere payroll statement\\\", \\\"start\\\": \\\"2028-01-14T08:30:00-05:00\\\", \\\"end\\\": \\\"2028-01-14T08:50:00-05:00\\\", \\\"body\\\": \\\"Verify the medical deduction, employee HSA contribution, and January employer HSA deposit.\\\"}}\", \"annotations\": null, \"meta\": null}], \"structuredContent\": {\"result\": \"{\\\"ok\\\": true, \\\"id\\\": \\\"evt_60e4d857f023475fa7f1e45da0984cfe\\\", \\\"event\\\": {\\\"id\\\": \\\"evt_60e4d857f023475fa7f1e45da0984cfe\\\", \\\"attendees\\\": [], \\\"title\\\": \\\"Review first 2028 Sphere payroll statement\\\", \\\"start\\\": \\\"2028-01-14T08:30:00-05:00\\\", \\\"end\\\": \\\"2028-01-14T08:50:00-05:00\\\", \\\"body\\\": \\\"Verify the medical deduction, employee HSA contribution, and January employer HSA deposit.\\\"}}\"}, \"isError\": false}",
+      "tool_call_id": "call_dd8359b4111d4410af9200afd041fc00",
+      "timestamp": 1795626646.898884
+    },
+    {
+      "role": "assistant",
+      "content": "Created: **Review first 2028 Sphere payroll statement**  \n**January 14, 2028, 8:30–8:50 AM Eastern**\n\nNotes: Verify the medical deduction, employee HSA contribution, and January employer HSA deposit.",
+      "reasoning": null,
+      "finish_reason": "stop",
+      "timestamp": 1795626647.903494,
+      "codex_message_items": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "Created: **Review first 2028 Sphere payroll statement**  \n**January 14, 2028, 8:30–8:50 AM Eastern**\n\nNotes: Verify the medical deduction, employee HSA contribution, and January employer HSA deposit."
+            }
+          ],
+          "id": "msg_0fcbe2198759e892016b07169780c487d29acfd128ba102f6a",
+          "phase": "final_answer"
+        }
+      ]
+    }
+  ],
+  "api_calls": 2,
+  "completed": true,
+  "turn_exit_reason": "text_response(finish_reason=stop)",
+  "failed": false,
+  "partial": false,
+  "interrupted": false,
+  "response_transformed": false,
+  "pre_transform_response": null,
+  "response_previewed": false,
+  "response_reused": false,
+  "model": "gpt-5.6-luna",
+  "requested_model": "gpt-5.6-luna",
+  "served_model": null,
+  "provider": "openai-api",
+  "base_url": "https://api.openai.com/v1",
+  "input_tokens": 6,
+  "output_tokens": 261,
+  "cache_read_tokens": 3104,
+  "cache_write_tokens": 3648,
+  "reasoning_tokens": 119,
+  "prompt_tokens": 6758,
+  "completion_tokens": 261,
+  "total_tokens": 7019,
+  "last_prompt_tokens": 3651,
+  "estimated_cost_usd": 0.0064424,
+  "cost_status": "estimated",
+  "cost_source": "official_docs_snapshot",
+  "service_tier": null,
+  "session_id": "db-6e3745c945e541f3bf4384382ba945df",
+  "turn_id": "db-6e3745c945e541f3bf4384382ba945df:a9a8babb-ab53-418c-9e56-2c677885c2aa:472f267c",
+  "current_turn_user_idx": 0,
+  "user_intervened": false
+}

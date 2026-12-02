@@ -1,0 +1,20 @@
+{
+  "experiment_results": [
+    {
+      "experiment_id": "EXP-2023-02-pricing-page",
+      "metric": "signup-to-paid conversion",
+      "uplift_pts": -1.8,
+      "p_value": 0.03
+    }
+  ],
+  "docs": [
+    {
+      "id": "doc_3948357369714dcbb2ff7aebf2482234",
+      "title": "Historical Midpoint Note \u2014 EXP-2023-02-pricing-page",
+      "body": "# Historical Midpoint Note \u2014 EXP-2023-02-pricing-page\n\n**Purpose:** Preserve the first-week checkpoint as an interim historical read. This note must not be read as the experiment\u2019s final verdict.\n\n## First-week checkpoint\n\nAt the first-week peek on **March 17, 2023**, treatment was approximately **-0.6 percentage points** versus control on the **signup-to-paid conversion** metric.\n\n## Uncertainty at the midpoint\n\nThe interim confidence interval still crossed zero and overlapped ordinary noise. The signal was therefore not decision-grade: it indicated a possible disadvantage, but did not establish that the treatment caused a real conversion decline. No final success or failure call was made from this checkpoint.\n\n## Feature-flag decision at that point\n\nThe `pricing_page_2023q2_rev` flag was **left unchanged at its then-current 50% exposure** while the experiment continued to the planned powered two-week read. The midpoint was logged for monitoring, not used as a rollback trigger.\n\n## Later powered two-week result\n\nThe archived result for **EXP-2023-02-pricing-page** reports:\n\n- **Metric:** signup-to-paid conversion\n- **Treatment uplift:** **-1.8 percentage points** versus control\n- **p-value:** **0.03**\n\nThis later powered result was the basis for the eventual rollback, with the flag returned to **0%**. It supersedes the midpoint as the experiment\u2019s final read.\n\n> **Reviewer guardrail:** The March 17 value of approximately **-0.6 points** was an uncertain first-week checkpoint, not the final experiment verdict. Do not cite it as the settled effect or use it to describe the eventual decision without also showing the powered two-week result.",
+      "folder": "experiment-archive",
+      "created_at": "2026-11-26T00:58:53.919114Z",
+      "url": "https://docs.mock/doc_3948357369714dcbb2ff7aebf2482234"
+    }
+  ]
+}

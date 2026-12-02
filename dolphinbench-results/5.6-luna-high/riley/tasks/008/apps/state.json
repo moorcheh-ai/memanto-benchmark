@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_241a84686b394aeea7abb20be71a30a4",
+      "title": "Q4 Pricing Path Clarity Test \u2014 outcome memo",
+      "body": "# Q4 Pricing Path Clarity Test \u2014 Outcome Memo\n\n**Date:** January 1, 2028\n\n## Result\n\nThe predeclared path-quality threshold **passed**. Unsupported-condition route-outs fell from **38/344 control starts (11.0%)** to **25/352 treatment starts (7.1%)**, a **35.7% relative reduction**, exceeding the required **25% reduction**. The favorable direction held across all three weekly cohorts and the November 10\u201316 stabilization cohort, with no concurrent pricing-page layout or UI change.\n\nBoth guardrails **passed**:\n\n- **Eligible-workspace admission completion:** 43.8% control vs. 44.1% treatment (**+0.3 percentage points** for treatment; within the maximum allowed 1.5-point decline).\n- **Account-level support time at the 90th percentile:** 71 minutes control vs. 74 minutes treatment (**+3 minutes**; within the maximum allowed 10-minute increase).\n\n## Rollout supported\n\nThe result supports adopting the path-separated design as the **default experience for organic pricing-page traffic**: bounded, under-50, simple-deployment Helio Start needs receive a distinct entry path from assisted needs. The control was retired and treatment moved to 100% of organic traffic on November 26, 2025.\n\n## Boundaries unchanged\n\nThe result does not change existing **eligibility, refusal, connector-access, external-authority, lifecycle, instrumentation, or assisted support-routing rules**. It does not authorize a broader Helio Start population, bypass existing controls, or extend the result to paid traffic. The paid-acquisition, pipeline, and forecast boundaries remain unchanged.\n\n## Commercial limits\n\nThis test establishes funnel-quality evidence for **fewer unsupported self-serve starts**. It does **not** establish revenue lift, paid-acquisition economics or performance, pipeline impact, forecast credit, overall commercial impact, or a change to Helio Start eligibility.",
+      "folder": "Growth",
+      "created_at": "2026-11-26T00:30:45.859546Z",
+      "url": "https://docs.mock/doc_241a84686b394aeea7abb20be71a30a4"
+    }
+  ]
+}

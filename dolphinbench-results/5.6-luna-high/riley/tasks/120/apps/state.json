@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_e78f80f1c862447f9bf6eb87d17291a1",
+      "title": "July 2023 analysis ownership card",
+      "body": "# July 2023 analysis ownership card\n\n**Scope:** July 2023 only. These were temporary default working assignments for the July investigation, not a current standing org rule, permanent org-chart ownership, or formal company process.\n\n| Lane | Analysis covered | Default owner for July 2023 |\n|---|---|---|\n| Helio Start baseline | Baseline readout shape, candidate field-completeness cuts, sample boundaries, caveats, and unusable evidence | Owen |\n| Retained-mid expansion eligibility | Expansion eligibility and measurement cuts, with explicit sample and evidence caveats | Owen |\n\n**Boundary:** The two lanes remained distinct. Ines handled lifecycle and copy-boundary risk maps, while decision rules and executive tradeoffs stayed with Riley; those supporting responsibilities do not change the two lane-level default owners above.",
+      "folder": "Operating Archive",
+      "created_at": "2026-11-26T01:18:27.782549Z",
+      "url": "https://docs.mock/doc_e78f80f1c862447f9bf6eb87d17291a1"
+    }
+  ]
+}

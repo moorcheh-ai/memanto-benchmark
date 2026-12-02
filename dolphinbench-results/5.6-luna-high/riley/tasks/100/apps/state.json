@@ -1,0 +1,10 @@
+{
+  "slack_dm_log": [
+    {
+      "id": "send_slack_dm_eafb3ea814c343bcacbb90018763a7f3",
+      "user": "tomas",
+      "message": "Fixed Q2 2027 Helio Start paid-test lane: the approved descriptive result is 18 of 25 workspaces paid-active, $27,860 in refund-adjusted collected cash, account-level support effort of 33 minutes at the median and 116 minutes at the 90th percentile, and five of 25 workspaces above 90 support minutes; excluded claim categories are causal acquisition, scale, pipeline, forecast, revenue, and support-improvement.",
+      "sent_at": "2026-11-26T01:08:36.599839Z"
+    }
+  ]
+}

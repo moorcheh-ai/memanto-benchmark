@@ -1,0 +1,10 @@
+{
+  "slack_log": [
+    {
+      "id": "send_slack_message_ae54b1cbb7ed4be2bddae46790049a4c",
+      "channel": "#helio-start-ops",
+      "message": "Helio Start authority-readiness routing:\n\u2022 HS-801 \u2014 Verified yes: continue through the ordinary eligibility/admission checks. Apply current verified external-authority readiness confirmation, recorded separately from admin proof and connector authentication.\n\u2022 HS-802 \u2014 No: route to Customer Success before admission and hold setup prompts. Apply pending external-authority confirmation/assistance; do not treat it as admitted.\n\u2022 HS-803 \u2014 Not sure: same route\u2014Customer Success before admission, setup prompts held. Apply pending external-authority confirmation/assistance until a definite verified answer is available.",
+      "sent_at": "2026-11-26T01:12:55.711412Z"
+    }
+  ]
+}

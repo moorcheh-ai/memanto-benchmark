@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_activation_recovery_banner_2028",
+      "title": "Shared-state activation-recovery banner \u2014 proposal",
+      "body": "# Shared-state activation-recovery banner \u2014 proposal\n\n## Proposal\nAdd an activation-recovery banner as a proposed consumer of the shared lifecycle state feed.\n\n## Replay status\nHistorical replay is complete. No semantic disagreement was found.\n\n## Decision record\nA decision comment is requested before further progression. No production approval is recorded in this proposal.",
+      "folder": "Growth",
+      "created_at": "2028-01-01T09:00:00-06:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_db4fcfccab0a49029b374cacd06a25f2",
+      "doc_id": "doc_activation_recovery_banner_2028",
+      "body": "## Decision \u2014 2028-01-01\n\nThe historical replay is complete and found no semantic disagreement. Under the standing shared-state consumer admission gate, the proposal may advance only to a bounded nonproduction shadow. It may not connect to production, become a production consumer, or use shadow-eligible records as a reusable production audience. The shared-state feed remains at five production consumers; this proposal is not a sixth.\n\nProduction still requires two separate approvals: Riley\u2019s explicit approval of the customer-action scope, and Daniela\u2019s explicit approval of production release and coordinated rollback controls. Neither approval is recorded here.\n\nThe admission intake must keep these fields explicit before any further admission step:\n- exact customer action;\n- every governed field the consumer will use, with each field\u2019s existing meaning unchanged;\n- source owner and freshness limit for each governed field;\n- fail-closed behavior for missing, stale, unresolved, or conflicting state;\n- suppression behavior and its trigger conditions;\n- customer-correction owner;\n- incident-stop owner; and\n- engineering rollback owner.\n\nAny future production evaluation must use fresh current-state evaluation, preserve the stated fail-closed and suppression behavior, and remain separately gated even if the shadow remains clean.",
+      "created_at": "2026-11-26T01:09:49.142325Z"
+    }
+  ]
+}

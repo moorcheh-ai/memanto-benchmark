@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_bc10604a434d424b9449f23b784b81a8",
+      "title": "Expansion Assist second cohort \u2014 eligibility integrity decision",
+      "body": "Date: 2028-01-01\n\nDecision: Keep the second cohort locked at 15 evidence-complete accounts. Do not relax eligibility to use the remaining three places under the approved 18-account operational allowance.\n\nThe allowance was a maximum operating capacity, not a target or a requirement to fill every slot. The locked roster contains the 15 accounts that passed deeper integration use, a currently active qualifying human admin, a product-visible usage ceiling newly crossed within the prior 14 days, and the Customer Success suppression check. The broader 31-account pass included five accounts suppressed for active adoption or renewal work, six with older ceiling events, three without a currently active qualifying admin, and two without sufficient integration depth.\n\nUsing marginal accounts to consume the remaining allowance would weaken the evidence boundary and make the cohort less comparable and auditable. The three unused places are therefore intentional headroom: they show that eligible evidence was scarce, not that capacity was missed, demand was lost, or eligibility should be broadened. Preserve the three-exposures-per-week ceiling and the locked 15-account roster.",
+      "folder": "cohort-governance archive",
+      "created_at": "2026-11-26T01:22:38.355625Z",
+      "url": "https://docs.mock/doc_bc10604a434d424b9449f23b784b81a8"
+    }
+  ]
+}

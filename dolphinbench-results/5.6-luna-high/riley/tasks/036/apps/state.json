@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {
+      "id": "doc_cf2c5a0da7744a0db0c3fe30e7e7ec83",
+      "title": "April 2023 onboarding and mid-segment analysis \u2014 data-quality erratum",
+      "body": "The stale cohort logic used the old mid-segment boundary of 50\u2013200 seat paid accounts. The corrected boundary is 75\u2013200 seats; 50\u201375-seat accounts behave more like starter and should be excluded from current mid-segment reads.\n\nTwo data-quality issues made the original analysis noisier than it should have been:\n- Classification: the segment job temporarily classified some 50\u201375-seat accounts as mid-segment, inflating the denominator and mixing starter behavior into the mid-segment result.\n- Timing: the onboarding send read stale segment membership from the cache window, so classification and send timing were out of phase. Separately, a roughly 36-hour CS auto-onboarding-nudge outage around April 15\u201316 shifted activation timing and created the April 17 dip; that artifact was not evidence that the onboarding-trigger change had failed.\n\nDo not reuse the old 50\u2013200-seat cut for new analysis. Retain it only when explicitly reproducing historical comparisons, and label it as the v1 definition.",
+      "folder": "default",
+      "created_at": "2026-11-26T00:41:57.295752Z",
+      "url": "https://docs.mock/doc_cf2c5a0da7744a0db0c3fe30e7e7ec83"
+    }
+  ]
+}

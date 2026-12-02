@@ -1,0 +1,18 @@
+{
+  "experiments": [
+    {
+      "experiment_id": "EXP-2023-02-onboarding-trigger",
+      "name": "EXP-2023-02-onboarding-trigger",
+      "hypothesis": "week-1 retention moves at least +2 pts if the email lands when they have actually crossed the first-use threshold, not while they are still half-dead in setup.",
+      "metric_of_record": "week-1 retention",
+      "cohort_scope": "mid-seg only",
+      "flag_id": "lifecycle_onboarding_trigger_v2",
+      "status": "shipped",
+      "designed_at": "2023-03-01",
+      "created_at": "2023-03-01T14:00:00-06:00",
+      "updated_at": "2026-11-26T01:29:18.873038Z",
+      "landed_at": "2023-04-10",
+      "learning_carryforward": "Historical control: the delay starts at signup and the email sends on literal calendar day 7, regardless of activation state. Historical variant: the activation event (crossing the first-use threshold) starts the email; it replaces the fixed calendar-day-7 trigger."
+    }
+  ]
+}

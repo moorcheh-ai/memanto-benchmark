@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_staff_archive_2023_04_21",
+      "title": "Staff notes archive \u2014 April 21, 2023",
+      "body": "## Mid-segment churn update\nThe churn problem was declared fixed at today's staff meeting following the onboarding-trigger rollout.",
+      "folder": "Growth archive",
+      "created_at": "2023-04-21T12:00:00-05:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_eb9972f30587453e8a8b0f4d7e60b7c1",
+      "doc_id": "doc_staff_archive_2023_04_21",
+      "body": "Correction for the April 21, 2023 staff meeting: the status was not \u201cfixed.\u201d I said the leading hypothesis still held; cohort 2 looked like a one-off CS-side outage rather than the fix failing, and the signup-source and tier cuts remained clean. The evidence gate still outstanding was cohort 3 landing the following week\u2014so the status was \u201cyes if cohort 3 holds,\u201d not a confirmed resolution. This comment is limited to what was known at the April 21 meeting and does not incorporate later outcomes.",
+      "created_at": "2026-11-26T01:27:27.161444Z"
+    }
+  ]
+}

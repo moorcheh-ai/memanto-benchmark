@@ -1,0 +1,19 @@
+{
+  "docs": [
+    {
+      "id": "doc_helio_start_pricing_refresh_2028",
+      "title": "Helio Start pricing-page refresh \u2014 2028 proposal",
+      "body": "# Helio Start pricing-page refresh \u2014 2028 proposal\n\n## Status\nProposed. The team wants a preflight decision before design work proceeds.\n\n## Proposed scope\n- Refresh the Helio Start pricing-page layout and plan presentation.\n- Rework the comparison area and primary call-to-action placement.\n- Preserve the existing bounded Helio Start and assisted entry paths.\n\n## Decision requested\nIdentify the preconditions and operating restrictions that must be satisfied before the team advances this proposal. This proposal contains no implementation logs, validation results, or completion attestations.",
+      "folder": "Growth",
+      "created_at": "2028-01-01T09:00:00-06:00"
+    }
+  ],
+  "doc_comments": [
+    {
+      "id": "docc_d1ec2aa2ee9f4d0992682376612839b2",
+      "doc_id": "doc_helio_start_pricing_refresh_2028",
+      "body": "**Preflight gate \u2014 not an approval.** Before any pricing-page experiment or public launch, establish and validate clean event taxonomy plus entitlement-state instrumentation that distinguishes self-serve-eligible accounts from sales- or Customer Success-assisted accounts. The required signals are admin complexity, import or migration help, support handoff, and entitlement state; entitlement must be captured at workspace creation and updated when support handoff or billing status changes, rather than inferred from plan name. If a pricing-page test proceeds, enforce the no-concurrent-layout/UI-change rule: do not reorder, collapse, or otherwise alter the page layout or UI during the test window, so attribution remains interpretable. This proposal contains no evidence that these prerequisites are complete.",
+      "created_at": "2026-11-26T01:33:31.257054Z"
+    }
+  ]
+}
